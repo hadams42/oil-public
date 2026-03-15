@@ -1,0 +1,21 @@
+[
+  { "rank": 1, "country": "United States", "consumption_mbd": 19.00, "world_share": 18.73, "cumulative_share": 18.73, "self_produced_pct": 100.0 },
+  { "rank": 2, "country": "China", "consumption_mbd": 16.37, "world_share": 16.14, "cumulative_share": 34.87, "self_produced_pct": 32.6 },
+  { "rank": 3, "country": "European Economic Area", "consumption_mbd": 10.9, "world_share": 10.75, "cumulative_share": 45.62, "self_produced_pct": 27.2 },
+  { "rank": 4, "country": "India", "consumption_mbd": 5.62, "world_share": 5.54, "cumulative_share": 50.93, "self_produced_pct": 16.9 },
+  { "rank": 5, "country": "Russo-Kazakh", "consumption_mbd": 4.20, "world_share": 4.14, "cumulative_share": 55.07, "self_produced_pct": 100.0 },
+  { "rank": 6, "country": "Japan", "consumption_mbd": 3.24, "world_share": 3.19, "cumulative_share": 58.26, "self_produced_pct": 3.2 },
+  { "rank": 7, "country": "South Korea", "consumption_mbd": 2.89, "world_share": 2.85, "cumulative_share": 61.11, "self_produced_pct": 3.9 },
+  { "rank": 8, "country": "Brazil", "consumption_mbd": 2.58, "world_share": 2.54, "cumulative_share": 63.65, "self_produced_pct": 100.0 },
+  { "rank": 9, "country": "Canada", "consumption_mbd": 2.33, "world_share": 2.30, "cumulative_share": 65.95, "self_produced_pct": 100.0 },
+  { "rank": 10, "country": "Iran", "consumption_mbd": 1.95, "world_share": 1.93, "cumulative_share": 67.88, "self_produced_pct": 100.0 },
+  { "rank": 11, "country": "Mexico", "consumption_mbd": 1.85, "world_share": 1.83, "cumulative_share": 69.71, "self_produced_pct": 100.0 },
+  { "rank": 12, "country": "Indonesia", "consumption_mbd": 1.63, "world_share": 1.61, "cumulative_share": 71.32, "self_produced_pct": 51.6 },
+  { "rank": 13, "country": "Singapore", "consumption_mbd": 1.49, "world_share": 1.47, "cumulative_share": 72.79, "self_produced_pct": 1.4 },
+  { "rank": 14, "country": "United Kingdom", "consumption_mbd": 1.33, "world_share": 1.31, "cumulative_share": 74.10, "self_produced_pct": 55.5 },
+  { "rank": 15, "country": "Thailand", "consumption_mbd": 1.25, "world_share": 1.24, "cumulative_share": 75.34, "self_produced_pct": 33.4 },
+  { "rank": 16, "country": "Pakistan", "consumption_mbd": 0.48, "world_share": 0.47, "cumulative_share": 75.81, "self_produced_pct": 17.0 },
+  { "rank": 17, "country": "Philippines", "consumption_mbd": 0.47, "world_share": 0.46, "cumulative_share": 76.27, "self_produced_pct": 3.0 },
+  { "rank": 18, "country": "MENA ex-Iran", "consumption_mbd": 7.84, "world_share": 7.73, "cumulative_share": 84.00, "self_produced_pct": 100.0 },
+  { "rank": 19, "country": "Other", "consumption_mbd": 16.20, "world_share": 15.98, "cumulative_share": 99.98, "self_produced_pct": 29.0 }
+]

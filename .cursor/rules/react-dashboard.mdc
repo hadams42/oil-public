@@ -1,0 +1,56 @@
+---
+description: React/TypeScript coding standards for dashboard source files
+globs: dashboard/src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# React/TypeScript Standards
+
+## Components
+
+- Functional components only, with named exports
+- One component per file; filename matches component name
+- Props interfaces defined above the component in the same file
+- Only move interfaces to `@/types` when shared by 3+ components
+
+```typescript
+interface TradeNetworkProps {
+  nodes: GraphNode[];
+  edges: GraphEdge[];
+  layoutType: LayoutTypes;
+}
+
+export function TradeNetwork({ nodes, edges, layoutType }: TradeNetworkProps) {
+  // ...
+}
+```
+
+## Imports
+
+Use the `@/` path alias for all project imports. Group order:
+
+1. React / React DOM
+2. Third-party libraries (reagraph, recharts, lucide-react, react-router)
+3. `@/types`
+4. `@/data`
+5. `@/lib`
+6. `@/hooks`
+7. `@/components`
+
+All data comes from `@/data` barrel -- never import `.json` files directly.
+
+## Type Safety
+
+- No `any` except the necessary casts in `src/data/index.ts`
+- Use discriminated unions for conditional rendering (consumer vs producer)
+- All hook return values with 3+ fields use named objects, not tuples
+
+## Library Patterns
+
+**Recharts**: always wrap in `<ResponsiveContainer width="100%" height={...}>`, use colors from `@/lib/colors.ts`.
+
+**Reagraph**: forward ref via `GraphCanvasRef`, pass `layoutType` as a prop (never hardcode layout strings in the canvas component).
+
+## Error Handling
+
+Wrap each page in an error boundary with a user-friendly fallback UI. Handle null/undefined data gracefully (e.g., `days_of_net_import_cover: null` for net exporters).

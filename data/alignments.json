@@ -1,0 +1,57 @@
+{
+  "entities": [
+    { "entity": "United States",          "alignment": "Western Alliance",  "color": "#2166AC", "basis": "Hegemon; NATO, Five Eyes, hub of bilateral alliances" },
+    { "entity": "Canada",                 "alignment": "Western Alliance",  "color": "#2166AC", "basis": "NATO, Five Eyes, USMCA" },
+    { "entity": "United Kingdom",         "alignment": "Western Alliance",  "color": "#2166AC", "basis": "NATO, Five Eyes, AUKUS" },
+    { "entity": "European Economic Area", "alignment": "Western Alliance",  "color": "#2166AC", "basis": "NATO overlap, EU institutions, transatlantic integration" },
+    { "entity": "Japan",                  "alignment": "Western Alliance",  "color": "#2166AC", "basis": "US-Japan Security Treaty, Quad" },
+    { "entity": "South Korea",            "alignment": "Western Alliance",  "color": "#2166AC", "basis": "US-ROK Mutual Defense Treaty" },
+
+    { "entity": "Philippines",            "alignment": "Western-Leaning",   "color": "#4EB3D3", "basis": "US Mutual Defense Treaty (1951), Enhanced Defense Cooperation Agreement" },
+    { "entity": "Singapore",              "alignment": "Western-Leaning",   "color": "#4EB3D3", "basis": "Major Security Cooperation Partner of US; pragmatic Western lean" },
+    { "entity": "Brazil",                 "alignment": "Western-Leaning",   "color": "#4EB3D3", "basis": "Western-institutionally embedded; major US/EU trade partner; economic gravity" },
+    { "entity": "Mexico",                 "alignment": "Western-Leaning",   "color": "#4EB3D3", "basis": "USMCA; deeply integrated with US economy; geographic dependence" },
+
+    { "entity": "China",                  "alignment": "Chinese Sphere",    "color": "#B2182B", "basis": "Principal pole; BRI architect, alternative institutional order (SCO, AIIB)" },
+    { "entity": "Pakistan",               "alignment": "Chinese Sphere",    "color": "#B2182B", "basis": "CPEC 'all-weather friendship'; China is primary patron and investor" },
+
+    { "entity": "Russo-Kazakh",           "alignment": "Russian Sphere",    "color": "#762A83", "basis": "Russia-dominated aggregate; CSTO, Eurasian Economic Union" },
+
+    { "entity": "India",                  "alignment": "Non-Aligned",       "color": "#1B7837", "basis": "NAM tradition; Quad member but largest Russian oil buyer; BRICS founder" },
+    { "entity": "Indonesia",              "alignment": "Non-Aligned",       "color": "#1B7837", "basis": "ASEAN centrality doctrine; hedges US and China symmetrically" },
+    { "entity": "Thailand",               "alignment": "Non-Aligned",       "color": "#1B7837", "basis": "US treaty ally (1954) but deep Chinese economic ties; true hedger" },
+
+    { "entity": "MENA ex-Iran",           "alignment": "Swing",             "color": "#E08214", "basis": "Aggregate exercises autonomy via OPEC+ leverage; plays all great powers" },
+
+    { "entity": "Iran",                   "alignment": "Sanctioned",       "color": "#2D2D2D", "basis": "US/EU sanctioned; Resistance Axis; sells oil to China; military cooperation with Russia; but subordinate to neither" }
+  ],
+  "gravity": {
+    "same_alignment_weight": 8,
+    "same_alignment_len": 1.2,
+    "overrides": {
+      "Chinese Sphere": { "weight": 12, "len": 0.8 }
+    }
+  },
+  "affinities": [
+    {
+      "between": ["Western Alliance", "Western-Leaning"],
+      "weight": 2,
+      "len": 3.0
+    },
+    {
+      "between": ["Chinese Sphere", "Russian Sphere"],
+      "weight": 5,
+      "len": 1.8
+    },
+    {
+      "between": ["Sanctioned", "Chinese Sphere"],
+      "weight": 4,
+      "len": 2.0
+    },
+    {
+      "between": ["Sanctioned", "Russian Sphere"],
+      "weight": 3,
+      "len": 2.5
+    }
+  ]
+}

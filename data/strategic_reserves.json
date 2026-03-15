@@ -1,0 +1,215 @@
+{
+  "metadata": {
+    "description": "Strategic and commercial oil reserve stocks per consumer (2024 data)",
+    "year": 2024,
+    "sources": [
+      "EIA Weekly Petroleum Status Report (US SPR and commercial stocks)",
+      "IEA Oil Market Report - Oil Stocks section",
+      "JOGMEC Annual Report (Japan government + industry stocks)",
+      "KNOC Annual Report (South Korea national reserves)",
+      "EU Oil Stocks Directive 2009/119/EC compliance data",
+      "India Strategic Petroleum Reserves Ltd (ISPRL) reports",
+      "Reuters, S&P Global, Argus Media estimates for non-IEA countries"
+    ],
+    "notes": [
+      "SPR = government-controlled strategic petroleum reserves.",
+      "Commercial stocks include refiners, importers, and tank farm inventories.",
+      "For net exporters (self_produced_pct = 100 in consumers.json), days_of_net_import_cover is null.",
+      "China SPR volume is a state secret; estimate based on satellite imagery analysis and IEA/industry estimates.",
+      "days_of_net_import_cover = total_stocks_million_barrels / (consumption_mbd * (1 - self_produced_pct/100)).",
+      "days_of_total_consumption_cover = total_stocks_million_barrels / consumption_mbd."
+    ]
+  },
+  "reserves": [
+    {
+      "country": "United States",
+      "spr_million_barrels": 372,
+      "commercial_stocks_million_barrels": 430,
+      "total_stocks_million_barrels": 802,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 42,
+      "iea_member": true,
+      "notes": "SPR at historically low levels after 180 mb emergency drawdown in 2022; Congress authorized partial refill"
+    },
+    {
+      "country": "China",
+      "spr_million_barrels": 550,
+      "commercial_stocks_million_barrels": 300,
+      "total_stocks_million_barrels": 850,
+      "days_of_net_import_cover": 77,
+      "days_of_total_consumption_cover": 52,
+      "iea_member": false,
+      "notes": "SPR is state secret; estimate based on satellite imagery of Zhoushan, Dalian, Huangdao, Tianjin, Lanzhou, Dushanzi, Jinzhou facilities; IEA associate member"
+    },
+    {
+      "country": "European Economic Area",
+      "spr_million_barrels": 250,
+      "commercial_stocks_million_barrels": 450,
+      "total_stocks_million_barrels": 700,
+      "days_of_net_import_cover": 88,
+      "days_of_total_consumption_cover": 64,
+      "iea_member": true,
+      "notes": "EU Oil Stocks Directive requires 90 days of net import cover; Norway holds additional stocks; aggregate compliance across 30 member states"
+    },
+    {
+      "country": "India",
+      "spr_million_barrels": 39,
+      "commercial_stocks_million_barrels": 70,
+      "total_stocks_million_barrels": 109,
+      "days_of_net_import_cover": 23,
+      "days_of_total_consumption_cover": 19,
+      "iea_member": false,
+      "notes": "ISPRL Phase 1 complete (Visakhapatnam, Mangalore, Padur = 39 mb); Phase 2 (Chandikhol, Padur expansion) under construction; IEA association country"
+    },
+    {
+      "country": "Russo-Kazakh",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 100,
+      "total_stocks_million_barrels": 100,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 24,
+      "iea_member": false,
+      "notes": "No formal SPR; commercial stocks are refinery and pipeline inventory; overwhelmingly net exporter"
+    },
+    {
+      "country": "Japan",
+      "spr_million_barrels": 320,
+      "commercial_stocks_million_barrels": 150,
+      "total_stocks_million_barrels": 470,
+      "days_of_net_import_cover": 150,
+      "days_of_total_consumption_cover": 145,
+      "iea_member": true,
+      "notes": "Government stockpiling (JOGMEC-managed) + legislated industry obligation; IEA 90-day requirement exceeded by wide margin"
+    },
+    {
+      "country": "South Korea",
+      "spr_million_barrels": 96,
+      "commercial_stocks_million_barrels": 85,
+      "total_stocks_million_barrels": 181,
+      "days_of_net_import_cover": 65,
+      "days_of_total_consumption_cover": 63,
+      "iea_member": true,
+      "notes": "KNOC manages 9 underground storage bases; industry stocks required by Petroleum Business Act"
+    },
+    {
+      "country": "Brazil",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 50,
+      "total_stocks_million_barrels": 50,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 19,
+      "iea_member": false,
+      "notes": "No formal SPR; net exporter since pre-salt deepwater output surpassed domestic demand; IEA association country"
+    },
+    {
+      "country": "Canada",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 80,
+      "total_stocks_million_barrels": 80,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 34,
+      "iea_member": true,
+      "notes": "No dedicated SPR; relies on market mechanisms, pipeline connectivity to US, and access to US SPR via bilateral agreement"
+    },
+    {
+      "country": "Iran",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 50,
+      "total_stocks_million_barrels": 50,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 26,
+      "iea_member": false,
+      "notes": "No formal SPR; commercial stocks include floating storage due to sanctions-constrained exports; overwhelmingly net exporter"
+    },
+    {
+      "country": "Mexico",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 40,
+      "total_stocks_million_barrels": 40,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 22,
+      "iea_member": true,
+      "notes": "No formal SPR despite IEA membership; Pemex operational stocks only; production declining, approaching net importer status"
+    },
+    {
+      "country": "Indonesia",
+      "spr_million_barrels": 10,
+      "commercial_stocks_million_barrels": 30,
+      "total_stocks_million_barrels": 40,
+      "days_of_net_import_cover": 51,
+      "days_of_total_consumption_cover": 25,
+      "iea_member": false,
+      "notes": "Pertamina manages limited government stocks; IEA association country; former OPEC member; net importer since 2004"
+    },
+    {
+      "country": "Singapore",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 65,
+      "total_stocks_million_barrels": 65,
+      "days_of_net_import_cover": 44,
+      "days_of_total_consumption_cover": 44,
+      "iea_member": false,
+      "notes": "No government SPR; massive commercial tank farm capacity (Jurong, Tuas); major Asian trading/storage hub; stocks partly transit/trading inventory"
+    },
+    {
+      "country": "United Kingdom",
+      "spr_million_barrels": 10,
+      "commercial_stocks_million_barrels": 45,
+      "total_stocks_million_barrels": 55,
+      "days_of_net_import_cover": 93,
+      "days_of_total_consumption_cover": 41,
+      "iea_member": true,
+      "notes": "Post-Brexit UK stockholding obligation (61 days of net imports); Compulsory Stocking Order 2012; North Sea production reduces import dependence"
+    },
+    {
+      "country": "Thailand",
+      "spr_million_barrels": 5,
+      "commercial_stocks_million_barrels": 25,
+      "total_stocks_million_barrels": 30,
+      "days_of_net_import_cover": 36,
+      "days_of_total_consumption_cover": 24,
+      "iea_member": false,
+      "notes": "EPPO (Energy Policy and Planning Office) mandates minimum commercial stock levels; limited government reserves"
+    },
+    {
+      "country": "Pakistan",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 5,
+      "total_stocks_million_barrels": 5,
+      "days_of_net_import_cover": 13,
+      "days_of_total_consumption_cover": 10,
+      "iea_member": false,
+      "notes": "No SPR; dangerously low reserves; chronic foreign exchange constraints limit advance procurement; 20-day minimum stock regulation rarely enforced"
+    },
+    {
+      "country": "Philippines",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 8,
+      "total_stocks_million_barrels": 8,
+      "days_of_net_import_cover": 18,
+      "days_of_total_consumption_cover": 17,
+      "iea_member": false,
+      "notes": "No government SPR; DOE mandates 30-day minimum industry stocks but compliance is partial; highly import-dependent"
+    },
+    {
+      "country": "MENA ex-Iran",
+      "spr_million_barrels": 0,
+      "commercial_stocks_million_barrels": 200,
+      "total_stocks_million_barrels": 200,
+      "days_of_net_import_cover": null,
+      "days_of_total_consumption_cover": 26,
+      "iea_member": false,
+      "notes": "No formal SPR in aggregate; Saudi Aramco maintains large operational stocks; overwhelmingly net exporter"
+    },
+    {
+      "country": "Other",
+      "spr_million_barrels": 50,
+      "commercial_stocks_million_barrels": 250,
+      "total_stocks_million_barrels": 300,
+      "days_of_net_import_cover": 26,
+      "days_of_total_consumption_cover": 19,
+      "iea_member": false,
+      "notes": "Aggregate of rest-of-world consumers; includes IEA members (Australia, New Zealand) with SPRs and many developing countries with minimal stocks"
+    }
+  ]
+}

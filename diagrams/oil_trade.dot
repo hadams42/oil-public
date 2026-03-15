@@ -1,0 +1,112 @@
+digraph OilTrade {
+    graph [
+        layout=fdp
+        overlap=prism
+        overlap_scaling=3
+        splines=true
+        bgcolor="#FAFAFA"
+        pad=0.8
+        sep="+12"
+        label="Global Oil Trade Supply Network (2024)\nColor ≈ geopolitical alignment   |   Node size ≈ import dependence %   |   Edge weight ≈ share of consumer demand supplied"
+        labelloc=t
+        fontsize=24
+        fontname="Helvetica-Bold"
+    ];
+
+    node [fontname="Helvetica"];
+    edge [fontname="Helvetica" fontsize=10 arrowsize=0.8];
+
+    // ---- Consumer nodes (circle, sized by self-production %) ----
+    US [label="United States\n100.0%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    China [label="China\n32.6%" shape=circle style=filled fillcolor="#B2182B" fontcolor="white" fontsize=17 fixedsize=true width=2.17 height=2.17];
+    EEA [label="EEA\n27.2%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=18 fixedsize=true width=2.23 height=2.23];
+    India [label="India\n16.9%" shape=circle style=filled fillcolor="#1B7837" fontcolor="white" fontsize=18 fixedsize=true width=2.33 height=2.33];
+    RussoKazakh [label="Russo-\nKazakh\n100.0%" shape=circle style=filled fillcolor="#762A83" fontcolor="white" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Japan [label="Japan\n3.2%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=19 fixedsize=true width=2.47 height=2.47];
+    SouthKorea [label="South\nKorea\n3.9%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=19 fixedsize=true width=2.46 height=2.46];
+    Brazil [label="Brazil\n100.0%" shape=circle style=filled fillcolor="#4EB3D3" fontcolor="#1A1A1A" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Canada [label="Canada\n100.0%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Iran [label="Iran\n100.0%" shape=circle style=filled fillcolor="#2D2D2D" fontcolor="white" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Mexico [label="Mexico\n100.0%" shape=circle style=filled fillcolor="#4EB3D3" fontcolor="#1A1A1A" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Indonesia [label="Indonesia\n51.6%" shape=circle style=filled fillcolor="#1B7837" fontcolor="white" fontsize=16 fixedsize=true width=1.98 height=1.98];
+    Singapore [label="Singapore\n1.4%" shape=circle style=filled fillcolor="#4EB3D3" fontcolor="#1A1A1A" fontsize=19 fixedsize=true width=2.49 height=2.49];
+    UK [label="United\nKingdom\n55.5%" shape=circle style=filled fillcolor="#2166AC" fontcolor="white" fontsize=16 fixedsize=true width=1.94 height=1.94];
+    Thailand [label="Thailand\n33.4%" shape=circle style=filled fillcolor="#1B7837" fontcolor="white" fontsize=17 fixedsize=true width=2.17 height=2.17];
+    Pakistan [label="Pakistan\n17.0%" shape=circle style=filled fillcolor="#B2182B" fontcolor="white" fontsize=18 fixedsize=true width=2.33 height=2.33];
+    Philippines [label="Philippines\n3.0%" shape=circle style=filled fillcolor="#4EB3D3" fontcolor="#1A1A1A" fontsize=19 fixedsize=true width=2.47 height=2.47];
+    MENA [label="MENA\nex-Iran\n100.0%" shape=circle style=filled fillcolor="#E08214" fontcolor="#1A1A1A" fontsize=13 fixedsize=true width=1.50 height=1.50];
+    Other [label="Other\nProducers\n29.0%" shape=circle style=filled fillcolor="#999999" fontcolor="#1A1A1A" fontsize=17 fixedsize=true width=2.21 height=2.21];
+
+    // ---- Producer-only nodes (hexagon) ----
+
+    // ---- Supply edges (producer -> consumer) ----
+    MENA -> US [penwidth=0.6 color="#E08214CC" weight=0.6 len=5.9 ];
+    Canada -> US [penwidth=1.8 color="#2166ACCC" weight=2.2 len=4.3 label="24.5%" fontcolor="#2166AC"];
+    Mexico -> US [penwidth=0.6 color="#4EB3D3CC" weight=3.0 len=3.5 ];
+    Other -> US [penwidth=0.5 color="#999999CC" weight=0.6 len=5.9 ];
+    MENA -> China [penwidth=2.1 color="#E08214EE" weight=2.0 len=4.5 label="29.5%" fontcolor="#E08214"];
+    Iran -> China [penwidth=0.9 color="#2D2D2DCC" weight=0.9 len=5.6 ];
+    RussoKazakh -> China [penwidth=1.2 color="#762A83CC" weight=1.2 len=5.3 label="13.9%" fontcolor="#762A83"];
+    Brazil -> China [penwidth=0.6 color="#4EB3D3CC" weight=0.7 len=5.8 ];
+    Other -> China [penwidth=1.0 color="#999999CC" weight=1.1 len=5.4 label="11.5%" fontcolor="#999999"];
+    MENA -> EEA [penwidth=1.3 color="#E08214CC" weight=1.3 len=5.2 label="15.3%" fontcolor="#E08214"];
+    US -> EEA [penwidth=1.0 color="#2166ACCC" weight=1.1 len=5.4 label="11.2%" fontcolor="#2166AC"];
+    RussoKazakh -> EEA [penwidth=0.8 color="#762A83CC" weight=0.9 len=5.6 ];
+    Brazil -> EEA [penwidth=0.6 color="#4EB3D3CC" weight=0.7 len=5.8 ];
+    Other -> EEA [penwidth=2.3 color="#999999EE" weight=2.2 len=4.3 label="33.5%" fontcolor="#999999"];
+    MENA -> India [penwidth=2.6 color="#E08214EE" weight=2.4 len=4.1 label="38.5%" fontcolor="#E08214"];
+    US -> India [penwidth=0.6 color="#2166ACCC" weight=0.6 len=5.9 ];
+    RussoKazakh -> India [penwidth=2.1 color="#762A83EE" weight=2.0 len=4.5 label="30.5%" fontcolor="#762A83"];
+    Other -> India [penwidth=1.9 color="#999999EE" weight=1.9 len=4.6 label="27.1%" fontcolor="#999999"];
+    MENA -> Japan [penwidth=5.3 color="#E08214EE" weight=4.9 len=1.6 label="87.7%" fontcolor="#E08214"];
+    US -> Japan [penwidth=0.6 color="#2166ACCC" weight=0.7 len=5.8 ];
+    Other -> Japan [penwidth=0.9 color="#999999CC" weight=0.9 len=5.6 ];
+    MENA -> SouthKorea [penwidth=3.5 color="#E08214EE" weight=3.3 len=3.2 label="55.5%" fontcolor="#E08214"];
+    US -> SouthKorea [penwidth=1.2 color="#2166ACCC" weight=1.2 len=5.3 label="14.4%" fontcolor="#2166AC"];
+    RussoKazakh -> SouthKorea [penwidth=0.7 color="#762A83CC" weight=0.8 len=5.7 ];
+    Other -> SouthKorea [penwidth=1.6 color="#999999CC" weight=1.5 len=5.0 label="20.7%" fontcolor="#999999"];
+    MENA -> Canada [penwidth=0.6 color="#E08214CC" weight=0.7 len=5.8 ];
+    US -> Canada [penwidth=0.9 color="#2166ACCC" weight=2.2 len=4.3 ];
+    Other -> Canada [penwidth=0.6 color="#999999CC" weight=0.7 len=5.8 ];
+    US -> Mexico [penwidth=3.0 color="#2166ACEE" weight=3.0 len=3.5 label="47.0%" fontcolor="#2166AC"];
+    MENA -> Indonesia [penwidth=1.3 color="#E08214CC" weight=1.3 len=5.2 label="16.0%" fontcolor="#E08214"];
+    US -> Indonesia [penwidth=0.5 color="#2166ACCC" weight=0.6 len=5.9 ];
+    Other -> Indonesia [penwidth=5.0 color="#999999EE" weight=4.6 len=1.9 label="81.5%" fontcolor="#999999"];
+    MENA -> Singapore [penwidth=3.5 color="#E08214EE" weight=3.2 len=3.2 label="55.0%" fontcolor="#E08214"];
+    US -> Singapore [penwidth=0.7 color="#2166ACCC" weight=0.8 len=5.8 ];
+    RussoKazakh -> Singapore [penwidth=0.6 color="#762A83CC" weight=0.7 len=5.8 ];
+    Brazil -> Singapore [penwidth=0.5 color="#4EB3D3CC" weight=0.6 len=5.9 ];
+    Other -> Singapore [penwidth=2.3 color="#999999EE" weight=2.2 len=4.3 label="33.5%" fontcolor="#999999"];
+    MENA -> UK [penwidth=0.5 color="#E08214CC" weight=0.6 len=5.9 ];
+    US -> UK [penwidth=1.4 color="#2166ACCC" weight=1.4 len=5.1 label="17.2%" fontcolor="#2166AC"];
+    RussoKazakh -> UK [penwidth=0.5 color="#762A83CC" weight=0.6 len=5.9 ];
+    EEA -> UK [penwidth=1.2 color="#2166ACCC" weight=1.2 len=5.3 label="14.3%" fontcolor="#2166AC"];
+    Other -> UK [penwidth=4.0 color="#999999EE" weight=3.7 len=2.8 label="64.0%" fontcolor="#999999"];
+    MENA -> Thailand [penwidth=3.0 color="#E08214EE" weight=2.8 len=3.7 label="46.3%" fontcolor="#E08214"];
+    US -> Thailand [penwidth=0.9 color="#2166ACCC" weight=1.0 len=5.5 ];
+    Other -> Thailand [penwidth=2.8 color="#999999EE" weight=2.6 len=3.9 label="42.4%" fontcolor="#999999"];
+    MENA -> Pakistan [penwidth=5.0 color="#E08214EE" weight=4.6 len=1.9 label="83.0%" fontcolor="#E08214"];
+    Other -> Pakistan [penwidth=1.4 color="#999999CC" weight=1.4 len=5.2 label="17.0%" fontcolor="#999999"];
+    MENA -> Philippines [penwidth=3.2 color="#E08214EE" weight=3.0 len=3.5 label="50.0%" fontcolor="#E08214"];
+    RussoKazakh -> Philippines [penwidth=0.5 color="#762A83CC" weight=0.6 len=5.9 ];
+    Other -> Philippines [penwidth=3.1 color="#999999EE" weight=2.9 len=3.6 label="48.0%" fontcolor="#999999"];
+
+    // ---- Geopolitical alignment legend ----
+    subgraph cluster_legend {
+        graph [style=invis label=""];
+        legend [shape=none margin=0 label=<
+    <TABLE BORDER="0" CELLBORDER="0" CELLSPACING="2" CELLPADDING="0">
+        <TR><TD COLSPAN="2" BORDER="0" CELLPADDING="6"><B><FONT POINT-SIZE="14">Geopolitical Alignment</FONT></B></TD></TR>
+        <TR><TD BGCOLOR="#2166AC" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="white">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Western Alliance</FONT></TD></TR>
+        <TR><TD BGCOLOR="#4EB3D3" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="#1A1A1A">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Western-Leaning</FONT></TD></TR>
+        <TR><TD BGCOLOR="#B2182B" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="white">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Chinese Sphere</FONT></TD></TR>
+        <TR><TD BGCOLOR="#762A83" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="white">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Russian Sphere</FONT></TD></TR>
+        <TR><TD BGCOLOR="#1B7837" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="white">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Non-Aligned</FONT></TD></TR>
+        <TR><TD BGCOLOR="#E08214" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="#1A1A1A">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Swing</FONT></TD></TR>
+        <TR><TD BGCOLOR="#2D2D2D" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="white">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Sanctioned</FONT></TD></TR>
+        <TR><TD BGCOLOR="#999999" WIDTH="24" HEIGHT="18" BORDER="1"><FONT COLOR="#1A1A1A">  </FONT></TD><TD ALIGN="LEFT" BORDER="0" CELLPADDING="4"><FONT POINT-SIZE="12"> Mixed / Other</FONT></TD></TR>
+    </TABLE>
+        >];
+    }
+
+}

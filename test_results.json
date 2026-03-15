@@ -1,0 +1,78 @@
+[
+  {
+    "page": "Overview",
+    "url": "http://localhost:5173",
+    "status": "PASS",
+    "elements_found": {
+      "cards": 18,
+      "heatmap": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Network Explorer",
+    "url": "http://localhost:5173/network",
+    "status": "PASS",
+    "elements_found": {
+      "graph": true,
+      "config_panel": false
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Scenarios",
+    "url": "http://localhost:5173/scenarios",
+    "status": "PASS",
+    "elements_found": {
+      "cards": true,
+      "charts": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Supply & Risk",
+    "url": "http://localhost:5173/supply-risk",
+    "status": "PASS",
+    "elements_found": {
+      "tabs": true,
+      "chart": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Chokepoints",
+    "url": "http://localhost:5173/chokepoints",
+    "status": "PASS",
+    "elements_found": {
+      "cards": true,
+      "dependency_chart": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Resilience",
+    "url": "http://localhost:5173/resilience",
+    "status": "PASS",
+    "elements_found": {
+      "scatter_chart": true,
+      "table": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  },
+  {
+    "page": "Country Profile",
+    "url": "http://localhost:5173/",
+    "status": "PASS",
+    "elements_found": {
+      "profile_content": true
+    },
+    "console_errors": [],
+    "page_errors": []
+  }
+]

@@ -1,0 +1,68 @@
+---
+description: Core project identity, tech stack, data model, and conventions for the oil trade risk dashboard
+alwaysApply: true
+---
+
+# Oil Trade Risk Intelligence Dashboard -- Project Context
+
+## Identity
+
+This repo (`oil/`) contains a geopolitical oil-trade risk analysis toolkit:
+- Python scripts (`compute_risk_metrics.py`, `generate_trade_dot.py`) that process data
+- 11 static JSON datasets in `data/`
+- A React/TypeScript dashboard in `dashboard/` that visualizes all of it
+
+## Tech Stack
+
+- **Vite** (latest) + **React 19** + **TypeScript 5.x**
+- **Tailwind CSS v4** via `@tailwindcss/vite` plugin (no `tailwind.config.js`)
+- **shadcn/ui** (New York style, Zinc base, CSS variables)
+- **Reagraph v4** -- WebGL 2D + 3D network graph
+- **Recharts v2** -- bar, line, radar, pie, scatter, treemap
+- **React Router v7** -- hash-based routing (`createHashRouter`)
+- **Lucide React** -- icons
+- **pnpm** -- package manager
+
+No backend. No API server. All data is static JSON bundled at build time.
+
+## Data Model
+
+11 JSON files in `data/`, with `risk_metrics.json` as the computed derivative:
+
+| File | Key shape |
+|------|-----------|
+| `consumers.json` | 17 consumer countries with consumption, self-production % |
+| `producers.json` | 10 producer entities with production, world share |
+| `alignments.json` | 19 entities mapped to 7 alignment categories + colors |
+| `trade_matrix.json` | 17x10 supply-share matrix (% of each consumer's demand) |
+| `chokepoints.json` | 7 chokepoint profiles + 47 producer-consumer routes |
+| `scenarios.json` | 8 disruption scenarios with impacts |
+| `strategic_reserves.json` | SPR/commercial stocks per consumer |
+| `producer_stability.json` | Stability scores and spare capacity per producer |
+| `price_sensitivity.json` | GDP impact of oil price changes per consumer |
+| `energy_transition.json` | EV share, renewables, oil intensity per consumer |
+| `risk_metrics.json` | Computed HHI, alignment risk, bilateral asymmetry, scenario impacts |
+
+## Directory Layout
+
+```
+dashboard/src/
+  data/         -- JSON copies + typed barrel (index.ts)
+  types/        -- all TypeScript interfaces (index.ts)
+  lib/          -- graph.ts, colors.ts, format.ts, scenario-engine.ts
+  hooks/        -- useNetworkConfig.ts, useCountryData.ts
+  components/
+    ui/         -- shadcn components
+    layout/     -- Sidebar, Header, PageShell
+    network/    -- TradeNetwork, NetworkConfigPanel, NodeDetailSheet
+    charts/     -- HHIBarChart, AlignmentStackedBar, etc.
+    shared/     -- KpiCard, TierBadge, EntityLink, etc.
+  pages/        -- Overview, NetworkExplorer, ScenarioSimulator, etc.
+```
+
+## Naming Conventions
+
+- **Components**: PascalCase (`TradeNetwork.tsx`)
+- **Utilities/hooks**: camelCase (`useNetworkConfig.ts`, `graph.ts`)
+- **Routes**: kebab-case (`supply-risk`, `country/:entity`)
+- **Types**: PascalCase interfaces, exported from `@/types`

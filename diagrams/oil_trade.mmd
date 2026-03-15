@@ -1,0 +1,168 @@
+---
+title: Global Oil Trade Supply Network (2024)
+---
+flowchart LR
+
+%% Color key (geopolitical alignment):
+%%   #2166AC = Western Alliance
+%%   #4EB3D3 = Western-Leaning
+%%   #B2182B = Chinese Sphere
+%%   #762A83 = Russian Sphere
+%%   #1B7837 = Non-Aligned
+%%   #E08214 = Swing
+%%   #2D2D2D = Sanctioned
+%%   #999999 = Mixed / Other
+
+    classDef WesternAlliance fill:#2166AC,stroke:#2166AC,color:#fff
+    classDef WesternLeaning fill:#4EB3D3,stroke:#4EB3D3,color:#1A1A1A
+    classDef ChineseSphere fill:#B2182B,stroke:#B2182B,color:#fff
+    classDef RussianSphere fill:#762A83,stroke:#762A83,color:#fff
+    classDef NonAligned fill:#1B7837,stroke:#1B7837,color:#fff
+    classDef Swing fill:#E08214,stroke:#E08214,color:#1A1A1A
+    classDef Sanctioned fill:#2D2D2D,stroke:#2D2D2D,color:#fff
+    classDef MixedOther fill:#999999,stroke:#999999,color:#1A1A1A
+
+    subgraph WesternAlliance [Western Alliance]
+        US(("United States<br/>100.0%")):::WesternAlliance
+        Canada(("Canada<br/>100.0%")):::WesternAlliance
+        UK(("United Kingdom<br/>55.5%")):::WesternAlliance
+        EEA(("EEA<br/>27.2%")):::WesternAlliance
+        Japan(("Japan<br/>3.2%")):::WesternAlliance
+        SouthKorea(("South Korea<br/>3.9%")):::WesternAlliance
+    end
+
+    subgraph WesternLeaning [Western-Leaning]
+        Philippines(("Philippines<br/>3.0%")):::WesternLeaning
+        Singapore(("Singapore<br/>1.4%")):::WesternLeaning
+        Brazil(("Brazil<br/>100.0%")):::WesternLeaning
+        Mexico(("Mexico<br/>100.0%")):::WesternLeaning
+    end
+
+    subgraph ChineseSphere [Chinese Sphere]
+        China(("China<br/>32.6%")):::ChineseSphere
+        Pakistan(("Pakistan<br/>17.0%")):::ChineseSphere
+    end
+
+    subgraph RussianSphere [Russian Sphere]
+        RussoKazakh(("Russo-Kazakh<br/>100.0%")):::RussianSphere
+    end
+
+    subgraph NonAligned [Non-Aligned]
+        India(("India<br/>16.9%")):::NonAligned
+        Indonesia(("Indonesia<br/>51.6%")):::NonAligned
+        Thailand(("Thailand<br/>33.4%")):::NonAligned
+    end
+
+    subgraph Swing [Swing]
+        MENA(("MENA ex-Iran<br/>100.0%")):::Swing
+    end
+
+    subgraph Sanctioned [Sanctioned]
+        Iran(("Iran<br/>100.0%")):::Sanctioned
+    end
+
+    subgraph MixedOther [Mixed / Other]
+        Other(("Other Producers<br/>29.0%")):::MixedOther
+    end
+
+    MENA --> US
+    Canada -->|24.5%| US
+    Mexico --> US
+    Other --> US
+    MENA -->|29.5%| China
+    Iran --> China
+    RussoKazakh -->|13.9%| China
+    Brazil --> China
+    Other -->|11.5%| China
+    MENA -->|15.3%| EEA
+    US -->|11.2%| EEA
+    RussoKazakh --> EEA
+    Brazil --> EEA
+    Other -->|33.5%| EEA
+    MENA -->|38.5%| India
+    US --> India
+    RussoKazakh -->|30.5%| India
+    Other -->|27.1%| India
+    MENA -->|87.7%| Japan
+    US --> Japan
+    Other --> Japan
+    MENA -->|55.5%| SouthKorea
+    US -->|14.4%| SouthKorea
+    RussoKazakh --> SouthKorea
+    Other -->|20.7%| SouthKorea
+    MENA --> Canada
+    US --> Canada
+    Other --> Canada
+    US -->|47.0%| Mexico
+    MENA -->|16.0%| Indonesia
+    US --> Indonesia
+    Other -->|81.5%| Indonesia
+    MENA -->|55.0%| Singapore
+    US --> Singapore
+    RussoKazakh --> Singapore
+    Brazil --> Singapore
+    Other -->|33.5%| Singapore
+    MENA --> UK
+    US -->|17.2%| UK
+    RussoKazakh --> UK
+    EEA -->|14.3%| UK
+    Other -->|64.0%| UK
+    MENA -->|46.3%| Thailand
+    US --> Thailand
+    Other -->|42.4%| Thailand
+    MENA -->|83.0%| Pakistan
+    Other -->|17.0%| Pakistan
+    MENA -->|50.0%| Philippines
+    RussoKazakh --> Philippines
+    Other -->|48.0%| Philippines
+
+    linkStyle 0 stroke:#E08214,stroke-width:1px
+    linkStyle 1 stroke:#2166AC,stroke-width:2px
+    linkStyle 2 stroke:#4EB3D3,stroke-width:1px
+    linkStyle 3 stroke:#999999,stroke-width:1px
+    linkStyle 4 stroke:#E08214,stroke-width:2px
+    linkStyle 5 stroke:#2D2D2D,stroke-width:1px
+    linkStyle 6 stroke:#762A83,stroke-width:1px
+    linkStyle 7 stroke:#4EB3D3,stroke-width:1px
+    linkStyle 8 stroke:#999999,stroke-width:1px
+    linkStyle 9 stroke:#E08214,stroke-width:1px
+    linkStyle 10 stroke:#2166AC,stroke-width:1px
+    linkStyle 11 stroke:#762A83,stroke-width:1px
+    linkStyle 12 stroke:#4EB3D3,stroke-width:1px
+    linkStyle 13 stroke:#999999,stroke-width:2px
+    linkStyle 14 stroke:#E08214,stroke-width:3px
+    linkStyle 15 stroke:#2166AC,stroke-width:1px
+    linkStyle 16 stroke:#762A83,stroke-width:2px
+    linkStyle 17 stroke:#999999,stroke-width:2px
+    linkStyle 18 stroke:#E08214,stroke-width:5px
+    linkStyle 19 stroke:#2166AC,stroke-width:1px
+    linkStyle 20 stroke:#999999,stroke-width:1px
+    linkStyle 21 stroke:#E08214,stroke-width:4px
+    linkStyle 22 stroke:#2166AC,stroke-width:1px
+    linkStyle 23 stroke:#762A83,stroke-width:1px
+    linkStyle 24 stroke:#999999,stroke-width:2px
+    linkStyle 25 stroke:#E08214,stroke-width:1px
+    linkStyle 26 stroke:#2166AC,stroke-width:1px
+    linkStyle 27 stroke:#999999,stroke-width:1px
+    linkStyle 28 stroke:#2166AC,stroke-width:3px
+    linkStyle 29 stroke:#E08214,stroke-width:1px
+    linkStyle 30 stroke:#2166AC,stroke-width:1px
+    linkStyle 31 stroke:#999999,stroke-width:5px
+    linkStyle 32 stroke:#E08214,stroke-width:3px
+    linkStyle 33 stroke:#2166AC,stroke-width:1px
+    linkStyle 34 stroke:#762A83,stroke-width:1px
+    linkStyle 35 stroke:#4EB3D3,stroke-width:1px
+    linkStyle 36 stroke:#999999,stroke-width:2px
+    linkStyle 37 stroke:#E08214,stroke-width:1px
+    linkStyle 38 stroke:#2166AC,stroke-width:1px
+    linkStyle 39 stroke:#762A83,stroke-width:1px
+    linkStyle 40 stroke:#2166AC,stroke-width:1px
+    linkStyle 41 stroke:#999999,stroke-width:4px
+    linkStyle 42 stroke:#E08214,stroke-width:3px
+    linkStyle 43 stroke:#2166AC,stroke-width:1px
+    linkStyle 44 stroke:#999999,stroke-width:3px
+    linkStyle 45 stroke:#E08214,stroke-width:5px
+    linkStyle 46 stroke:#999999,stroke-width:1px
+    linkStyle 47 stroke:#E08214,stroke-width:3px
+    linkStyle 48 stroke:#762A83,stroke-width:1px
+    linkStyle 49 stroke:#999999,stroke-width:3px

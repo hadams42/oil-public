@@ -1,0 +1,1711 @@
+{
+  "metadata": {
+    "generated_by": "compute_risk_metrics.py",
+    "timestamp": "2026-03-08T20:52:15.448419+00:00",
+    "data_year": 2024,
+    "alignment_risk_weights": {
+      "Western Alliance": 0,
+      "Western-Leaning": 0.1,
+      "Non-Aligned": 0.4,
+      "Swing": 0.65,
+      "Chinese Sphere": 0.75,
+      "Russian Sphere": 0.85,
+      "Sanctioned": 1
+    },
+    "hhi_tiers": {
+      "Unconcentrated": "< 1500",
+      "Moderate": "1500 - 2500",
+      "Concentrated": "2500 - 5000",
+      "Critical": "> 5000"
+    },
+    "flow_threshold_pct": 2,
+    "notes": [
+      "HHI includes domestic self-supply in concentration calculation.",
+      "'Other' producer treated as Non-Aligned for alignment risk.",
+      "Producer export shares derived from trade matrix (17 consumer rows); slight overestimates for producers with large flows to unmodeled 'Other'/'MENA' consumers.",
+      "Scenario disruption = sum of affected supply_pct * (supply_reduction_pct / 100).",
+      "Days of reserve cover = total_stocks_million_barrels / shortfall_mbd."
+    ]
+  },
+  "per_consumer": {
+    "United States": {
+      "consumption_mbd": 19,
+      "hhi": {
+        "value": 4956,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 3.3,
+        "pct_western_alliance": 90.3,
+        "pct_western_leaning": 4.4,
+        "pct_non_aligned": 2.4,
+        "pct_swing": 2.9,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 2.9,
+          "remaining_supply_pct": 97.1,
+          "at_risk_mbd": 0.55,
+          "days_of_reserve_cover": 1456
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0.6,
+          "remaining_supply_pct": 99.4,
+          "at_risk_mbd": 0.11,
+          "days_of_reserve_cover": 7278
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 2.9,
+          "remaining_supply_pct": 97.1,
+          "at_risk_mbd": 0.55,
+          "days_of_reserve_cover": 1456
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 2.9,
+          "remaining_supply_pct": 97.1,
+          "at_risk_mbd": 0.55,
+          "days_of_reserve_cover": 1456
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0.2,
+          "remaining_supply_pct": 99.8,
+          "at_risk_mbd": 0.04,
+          "days_of_reserve_cover": 21985
+        }
+      }
+    },
+    "China": {
+      "consumption_mbd": 16.37,
+      "hhi": {
+        "value": 2347,
+        "tier": "Moderate"
+      },
+      "alignment_risk": {
+        "composite_score": 69.2,
+        "pct_western_alliance": 0.5,
+        "pct_western_leaning": 3.1,
+        "pct_non_aligned": 11.5,
+        "pct_swing": 29.5,
+        "pct_chinese_sphere": 32.6,
+        "pct_russian_sphere": 13.9,
+        "pct_sanctioned": 8.9
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 38.4,
+          "remaining_supply_pct": 61.6,
+          "at_risk_mbd": 6.29,
+          "days_of_reserve_cover": 135
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 42.4,
+          "remaining_supply_pct": 57.6,
+          "at_risk_mbd": 6.94,
+          "days_of_reserve_cover": 122
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 8.3,
+          "remaining_supply_pct": 91.7,
+          "at_risk_mbd": 1.37,
+          "days_of_reserve_cover": 623
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 5.9,
+          "remaining_supply_pct": 94.1,
+          "at_risk_mbd": 0.97,
+          "days_of_reserve_cover": 880
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 8.9,
+          "remaining_supply_pct": 91.1,
+          "at_risk_mbd": 1.46,
+          "days_of_reserve_cover": 583
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0.9,
+          "remaining_supply_pct": 99.1,
+          "at_risk_mbd": 0.15,
+          "days_of_reserve_cover": 5644
+        }
+      }
+    },
+    "European Economic Area": {
+      "consumption_mbd": 10.9,
+      "hhi": {
+        "value": 2295,
+        "tier": "Moderate"
+      },
+      "alignment_risk": {
+        "composite_score": 30.3,
+        "pct_western_alliance": 39.5,
+        "pct_western_leaning": 4,
+        "pct_non_aligned": 33.5,
+        "pct_swing": 15.3,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 7.7,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 15.3,
+          "remaining_supply_pct": 84.7,
+          "at_risk_mbd": 1.67,
+          "days_of_reserve_cover": 420
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 4.6,
+          "remaining_supply_pct": 95.4,
+          "at_risk_mbd": 0.5,
+          "days_of_reserve_cover": 1390
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 3.1,
+          "remaining_supply_pct": 96.9,
+          "at_risk_mbd": 0.33,
+          "days_of_reserve_cover": 2099
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 15.3,
+          "remaining_supply_pct": 84.7,
+          "at_risk_mbd": 1.67,
+          "days_of_reserve_cover": 420
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 15.3,
+          "remaining_supply_pct": 84.7,
+          "at_risk_mbd": 1.67,
+          "days_of_reserve_cover": 420
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 2.7,
+          "remaining_supply_pct": 97.3,
+          "at_risk_mbd": 0.29,
+          "days_of_reserve_cover": 2396
+        }
+      }
+    },
+    "India": {
+      "consumption_mbd": 5.62,
+      "hhi": {
+        "value": 3155,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 61.9,
+        "pct_western_alliance": 2.8,
+        "pct_western_leaning": 1.1,
+        "pct_non_aligned": 27.1,
+        "pct_swing": 38.5,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 30.5,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 38.5,
+          "remaining_supply_pct": 61.5,
+          "at_risk_mbd": 2.16,
+          "days_of_reserve_cover": 50
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 18.3,
+          "remaining_supply_pct": 81.7,
+          "at_risk_mbd": 1.03,
+          "days_of_reserve_cover": 106
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 7.7,
+          "remaining_supply_pct": 92.3,
+          "at_risk_mbd": 0.43,
+          "days_of_reserve_cover": 252
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 2.2,
+          "remaining_supply_pct": 97.8,
+          "at_risk_mbd": 0.12,
+          "days_of_reserve_cover": 895
+        }
+      }
+    },
+    "Russo-Kazakh": {
+      "consumption_mbd": 4.2,
+      "hhi": {
+        "value": 10000,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 85,
+        "pct_western_alliance": 0,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 0,
+        "pct_swing": 0,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 100,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        }
+      }
+    },
+    "Japan": {
+      "consumption_mbd": 3.24,
+      "hhi": {
+        "value": 7769,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 60.9,
+        "pct_western_alliance": 3.4,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 8.1,
+        "pct_swing": 87.7,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0.8,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 87.7,
+          "remaining_supply_pct": 12.3,
+          "at_risk_mbd": 2.84,
+          "days_of_reserve_cover": 165
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 76.6,
+          "remaining_supply_pct": 23.4,
+          "at_risk_mbd": 2.48,
+          "days_of_reserve_cover": 189
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0.5,
+          "remaining_supply_pct": 99.5,
+          "at_risk_mbd": 0.02,
+          "days_of_reserve_cover": 30221
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 17.5,
+          "remaining_supply_pct": 82.5,
+          "at_risk_mbd": 0.57,
+          "days_of_reserve_cover": 827
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0.6,
+          "remaining_supply_pct": 99.4,
+          "at_risk_mbd": 0.02,
+          "days_of_reserve_cover": 22386
+        }
+      }
+    },
+    "South Korea": {
+      "consumption_mbd": 2.89,
+      "hhi": {
+        "value": 3753,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 49.4,
+        "pct_western_alliance": 15.9,
+        "pct_western_leaning": 2.2,
+        "pct_non_aligned": 20.7,
+        "pct_swing": 55.5,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 5.7,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 55.5,
+          "remaining_supply_pct": 44.5,
+          "at_risk_mbd": 1.6,
+          "days_of_reserve_cover": 113
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 61,
+          "remaining_supply_pct": 39,
+          "at_risk_mbd": 1.76,
+          "days_of_reserve_cover": 103
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 3.4,
+          "remaining_supply_pct": 96.6,
+          "at_risk_mbd": 0.1,
+          "days_of_reserve_cover": 1831
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 11.1,
+          "remaining_supply_pct": 88.9,
+          "at_risk_mbd": 0.32,
+          "days_of_reserve_cover": 564
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 1.7,
+          "remaining_supply_pct": 98.3,
+          "at_risk_mbd": 0.05,
+          "days_of_reserve_cover": 3782
+        }
+      }
+    },
+    "Brazil": {
+      "consumption_mbd": 2.58,
+      "hhi": {
+        "value": 10000,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 10,
+        "pct_western_alliance": 0,
+        "pct_western_leaning": 100,
+        "pct_non_aligned": 0,
+        "pct_swing": 0,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        }
+      }
+    },
+    "Canada": {
+      "consumption_mbd": 2.33,
+      "hhi": {
+        "value": 7320,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 3.4,
+        "pct_western_alliance": 93.6,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 3,
+        "pct_swing": 3.4,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 3.4,
+          "remaining_supply_pct": 96.6,
+          "at_risk_mbd": 0.08,
+          "days_of_reserve_cover": 1010
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0.7,
+          "remaining_supply_pct": 99.3,
+          "at_risk_mbd": 0.02,
+          "days_of_reserve_cover": 5049
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 3.4,
+          "remaining_supply_pct": 96.6,
+          "at_risk_mbd": 0.08,
+          "days_of_reserve_cover": 1010
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 3.4,
+          "remaining_supply_pct": 96.6,
+          "at_risk_mbd": 0.08,
+          "days_of_reserve_cover": 1010
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0.2,
+          "remaining_supply_pct": 99.8,
+          "at_risk_mbd": 0.01,
+          "days_of_reserve_cover": 14306
+        }
+      }
+    },
+    "Iran": {
+      "consumption_mbd": 1.95,
+      "hhi": {
+        "value": 10000,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 100,
+        "pct_western_alliance": 0,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 0,
+        "pct_swing": 0,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 100
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        }
+      }
+    },
+    "Mexico": {
+      "consumption_mbd": 1.85,
+      "hhi": {
+        "value": 4955,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 5.5,
+        "pct_western_alliance": 47,
+        "pct_western_leaning": 52.4,
+        "pct_non_aligned": 0.6,
+        "pct_swing": 0,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": 45045
+        }
+      }
+    },
+    "Indonesia": {
+      "consumption_mbd": 1.63,
+      "hhi": {
+        "value": 6904,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 43,
+        "pct_western_alliance": 2.5,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 81.5,
+        "pct_swing": 16,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 16,
+          "remaining_supply_pct": 84,
+          "at_risk_mbd": 0.26,
+          "days_of_reserve_cover": 153
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 78,
+          "remaining_supply_pct": 22,
+          "at_risk_mbd": 1.27,
+          "days_of_reserve_cover": 31
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 3.2,
+          "remaining_supply_pct": 96.8,
+          "at_risk_mbd": 0.05,
+          "days_of_reserve_cover": 767
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 6.5,
+          "remaining_supply_pct": 93.5,
+          "at_risk_mbd": 0.11,
+          "days_of_reserve_cover": 376
+        }
+      }
+    },
+    "Singapore": {
+      "consumption_mbd": 1.49,
+      "hhi": {
+        "value": 4194,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 52.8,
+        "pct_western_alliance": 5,
+        "pct_western_leaning": 2.5,
+        "pct_non_aligned": 33.5,
+        "pct_swing": 55,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 4,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 55,
+          "remaining_supply_pct": 45,
+          "at_risk_mbd": 0.82,
+          "days_of_reserve_cover": 79
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 72.8,
+          "remaining_supply_pct": 27.2,
+          "at_risk_mbd": 1.08,
+          "days_of_reserve_cover": 60
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 2.4,
+          "remaining_supply_pct": 97.6,
+          "at_risk_mbd": 0.04,
+          "days_of_reserve_cover": 1818
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 11,
+          "remaining_supply_pct": 89,
+          "at_risk_mbd": 0.16,
+          "days_of_reserve_cover": 397
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 2.7,
+          "remaining_supply_pct": 97.3,
+          "at_risk_mbd": 0.04,
+          "days_of_reserve_cover": 1628
+        }
+      }
+    },
+    "United Kingdom": {
+      "consumption_mbd": 1.33,
+      "hhi": {
+        "value": 4607,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 29,
+        "pct_western_alliance": 31.5,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 64,
+        "pct_swing": 2,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 2.5,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 2,
+          "remaining_supply_pct": 98,
+          "at_risk_mbd": 0.03,
+          "days_of_reserve_cover": 2068
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 1.5,
+          "remaining_supply_pct": 98.5,
+          "at_risk_mbd": 0.02,
+          "days_of_reserve_cover": 2757
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 0.4,
+          "remaining_supply_pct": 99.6,
+          "at_risk_mbd": 0.01,
+          "days_of_reserve_cover": 10338
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 2,
+          "remaining_supply_pct": 98,
+          "at_risk_mbd": 0.03,
+          "days_of_reserve_cover": 2068
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 2,
+          "remaining_supply_pct": 98,
+          "at_risk_mbd": 0.03,
+          "days_of_reserve_cover": 2068
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 5.1,
+          "remaining_supply_pct": 94.9,
+          "at_risk_mbd": 0.07,
+          "days_of_reserve_cover": 808
+        }
+      }
+    },
+    "Thailand": {
+      "consumption_mbd": 1.25,
+      "hhi": {
+        "value": 4035,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 48.6,
+        "pct_western_alliance": 9.5,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 42.4,
+        "pct_swing": 46.3,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 1.8,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 46.3,
+          "remaining_supply_pct": 53.7,
+          "at_risk_mbd": 0.58,
+          "days_of_reserve_cover": 52
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 71,
+          "remaining_supply_pct": 29,
+          "at_risk_mbd": 0.89,
+          "days_of_reserve_cover": 34
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 1.1,
+          "remaining_supply_pct": 98.9,
+          "at_risk_mbd": 0.01,
+          "days_of_reserve_cover": 2222
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 9.3,
+          "remaining_supply_pct": 90.7,
+          "at_risk_mbd": 0.12,
+          "days_of_reserve_cover": 259
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 3.4,
+          "remaining_supply_pct": 96.6,
+          "at_risk_mbd": 0.04,
+          "days_of_reserve_cover": 708
+        }
+      }
+    },
+    "Pakistan": {
+      "consumption_mbd": 0.48,
+      "hhi": {
+        "value": 7178,
+        "tier": "Critical"
+      },
+      "alignment_risk": {
+        "composite_score": 60.8,
+        "pct_western_alliance": 0,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 17,
+        "pct_swing": 83,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 0,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 83,
+          "remaining_supply_pct": 17,
+          "at_risk_mbd": 0.4,
+          "days_of_reserve_cover": 13
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 16.6,
+          "remaining_supply_pct": 83.4,
+          "at_risk_mbd": 0.08,
+          "days_of_reserve_cover": 63
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 1.4,
+          "remaining_supply_pct": 98.6,
+          "at_risk_mbd": 0.01,
+          "days_of_reserve_cover": 766
+        }
+      }
+    },
+    "Philippines": {
+      "consumption_mbd": 0.47,
+      "hhi": {
+        "value": 4808,
+        "tier": "Concentrated"
+      },
+      "alignment_risk": {
+        "composite_score": 53.4,
+        "pct_western_alliance": 0,
+        "pct_western_leaning": 0,
+        "pct_non_aligned": 48,
+        "pct_swing": 50,
+        "pct_chinese_sphere": 0,
+        "pct_russian_sphere": 2,
+        "pct_sanctioned": 0
+      },
+      "scenario_impacts": {
+        "hormuz_closure": {
+          "disrupted_supply_pct": 50,
+          "remaining_supply_pct": 50,
+          "at_risk_mbd": 0.23,
+          "days_of_reserve_cover": 34
+        },
+        "malacca_disruption": {
+          "disrupted_supply_pct": 78.4,
+          "remaining_supply_pct": 21.6,
+          "at_risk_mbd": 0.37,
+          "days_of_reserve_cover": 22
+        },
+        "russian_sanctions_enforcement": {
+          "disrupted_supply_pct": 1.2,
+          "remaining_supply_pct": 98.8,
+          "at_risk_mbd": 0.01,
+          "days_of_reserve_cover": 1418
+        },
+        "abqaiq_attack": {
+          "disrupted_supply_pct": 10,
+          "remaining_supply_pct": 90,
+          "at_risk_mbd": 0.05,
+          "days_of_reserve_cover": 170
+        },
+        "red_sea_blockade": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "iran_shutdown": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "suez_closure": {
+          "disrupted_supply_pct": 0,
+          "remaining_supply_pct": 100,
+          "at_risk_mbd": 0,
+          "days_of_reserve_cover": null
+        },
+        "venezuelan_collapse": {
+          "disrupted_supply_pct": 3.8,
+          "remaining_supply_pct": 96.2,
+          "at_risk_mbd": 0.02,
+          "days_of_reserve_cover": 443
+        }
+      }
+    }
+  },
+  "per_pair": [
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "United States",
+      "flow_mbd": 0.55,
+      "consumer_dependency_pct": 2.9,
+      "producer_export_share_pct": 3.4,
+      "leverage_ratio": 0.85
+    },
+    {
+      "producer": "Canada",
+      "consumer": "United States",
+      "flow_mbd": 4.66,
+      "consumer_dependency_pct": 24.5,
+      "producer_export_share_pct": 96,
+      "leverage_ratio": 0.26
+    },
+    {
+      "producer": "Mexico",
+      "consumer": "United States",
+      "flow_mbd": 0.63,
+      "consumer_dependency_pct": 3.3,
+      "producer_export_share_pct": 86.2,
+      "leverage_ratio": 0.04
+    },
+    {
+      "producer": "Other",
+      "consumer": "United States",
+      "flow_mbd": 0.46,
+      "consumer_dependency_pct": 2.4,
+      "producer_export_share_pct": 3.8,
+      "leverage_ratio": 0.63
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "China",
+      "flow_mbd": 4.83,
+      "consumer_dependency_pct": 29.5,
+      "producer_export_share_pct": 30.1,
+      "leverage_ratio": 0.98
+    },
+    {
+      "producer": "Iran",
+      "consumer": "China",
+      "flow_mbd": 1.46,
+      "consumer_dependency_pct": 8.9,
+      "producer_export_share_pct": 100,
+      "leverage_ratio": 0.09
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "China",
+      "flow_mbd": 2.28,
+      "consumer_dependency_pct": 13.9,
+      "producer_export_share_pct": 44.2,
+      "leverage_ratio": 0.31
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "China",
+      "flow_mbd": 0.51,
+      "consumer_dependency_pct": 3.1,
+      "producer_export_share_pct": 41.8,
+      "leverage_ratio": 0.07
+    },
+    {
+      "producer": "Other",
+      "consumer": "China",
+      "flow_mbd": 1.88,
+      "consumer_dependency_pct": 11.5,
+      "producer_export_share_pct": 15.7,
+      "leverage_ratio": 0.73
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "European Economic Area",
+      "flow_mbd": 1.67,
+      "consumer_dependency_pct": 15.3,
+      "producer_export_share_pct": 10.4,
+      "leverage_ratio": 1.47
+    },
+    {
+      "producer": "United States",
+      "consumer": "European Economic Area",
+      "flow_mbd": 1.22,
+      "consumer_dependency_pct": 11.2,
+      "producer_export_share_pct": 35,
+      "leverage_ratio": 0.32
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "European Economic Area",
+      "flow_mbd": 0.84,
+      "consumer_dependency_pct": 7.7,
+      "producer_export_share_pct": 16.3,
+      "leverage_ratio": 0.47
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "European Economic Area",
+      "flow_mbd": 0.39,
+      "consumer_dependency_pct": 3.6,
+      "producer_export_share_pct": 32.3,
+      "leverage_ratio": 0.11
+    },
+    {
+      "producer": "Other",
+      "consumer": "European Economic Area",
+      "flow_mbd": 3.65,
+      "consumer_dependency_pct": 33.5,
+      "producer_export_share_pct": 30.5,
+      "leverage_ratio": 1.1
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "India",
+      "flow_mbd": 2.16,
+      "consumer_dependency_pct": 38.5,
+      "producer_export_share_pct": 13.5,
+      "leverage_ratio": 2.86
+    },
+    {
+      "producer": "United States",
+      "consumer": "India",
+      "flow_mbd": 0.16,
+      "consumer_dependency_pct": 2.8,
+      "producer_export_share_pct": 4.5,
+      "leverage_ratio": 0.62
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "India",
+      "flow_mbd": 1.71,
+      "consumer_dependency_pct": 30.5,
+      "producer_export_share_pct": 33.3,
+      "leverage_ratio": 0.92
+    },
+    {
+      "producer": "Other",
+      "consumer": "India",
+      "flow_mbd": 1.52,
+      "consumer_dependency_pct": 27.1,
+      "producer_export_share_pct": 12.7,
+      "leverage_ratio": 2.13
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Japan",
+      "flow_mbd": 2.84,
+      "consumer_dependency_pct": 87.7,
+      "producer_export_share_pct": 17.7,
+      "leverage_ratio": 4.96
+    },
+    {
+      "producer": "United States",
+      "consumer": "Japan",
+      "flow_mbd": 0.11,
+      "consumer_dependency_pct": 3.4,
+      "producer_export_share_pct": 3.2,
+      "leverage_ratio": 1.08
+    },
+    {
+      "producer": "Other",
+      "consumer": "Japan",
+      "flow_mbd": 0.26,
+      "consumer_dependency_pct": 8.1,
+      "producer_export_share_pct": 2.2,
+      "leverage_ratio": 3.69
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "South Korea",
+      "flow_mbd": 1.6,
+      "consumer_dependency_pct": 55.5,
+      "producer_export_share_pct": 10,
+      "leverage_ratio": 5.56
+    },
+    {
+      "producer": "United States",
+      "consumer": "South Korea",
+      "flow_mbd": 0.42,
+      "consumer_dependency_pct": 14.4,
+      "producer_export_share_pct": 11.9,
+      "leverage_ratio": 1.21
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "South Korea",
+      "flow_mbd": 0.16,
+      "consumer_dependency_pct": 5.7,
+      "producer_export_share_pct": 3.2,
+      "leverage_ratio": 1.78
+    },
+    {
+      "producer": "Other",
+      "consumer": "South Korea",
+      "flow_mbd": 0.6,
+      "consumer_dependency_pct": 20.7,
+      "producer_export_share_pct": 5,
+      "leverage_ratio": 4.14
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Canada",
+      "flow_mbd": 0.08,
+      "consumer_dependency_pct": 3.4,
+      "producer_export_share_pct": 0.5,
+      "leverage_ratio": 6.89
+    },
+    {
+      "producer": "United States",
+      "consumer": "Canada",
+      "flow_mbd": 0.2,
+      "consumer_dependency_pct": 8.6,
+      "producer_export_share_pct": 5.7,
+      "leverage_ratio": 1.5
+    },
+    {
+      "producer": "Other",
+      "consumer": "Canada",
+      "flow_mbd": 0.07,
+      "consumer_dependency_pct": 3,
+      "producer_export_share_pct": 0.6,
+      "leverage_ratio": 5.14
+    },
+    {
+      "producer": "United States",
+      "consumer": "Mexico",
+      "flow_mbd": 0.87,
+      "consumer_dependency_pct": 47,
+      "producer_export_share_pct": 24.9,
+      "leverage_ratio": 1.88
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Indonesia",
+      "flow_mbd": 0.26,
+      "consumer_dependency_pct": 16,
+      "producer_export_share_pct": 1.6,
+      "leverage_ratio": 9.85
+    },
+    {
+      "producer": "United States",
+      "consumer": "Indonesia",
+      "flow_mbd": 0.04,
+      "consumer_dependency_pct": 2.5,
+      "producer_export_share_pct": 1.2,
+      "leverage_ratio": 2.14
+    },
+    {
+      "producer": "Other",
+      "consumer": "Indonesia",
+      "flow_mbd": 1.33,
+      "consumer_dependency_pct": 81.5,
+      "producer_export_share_pct": 11.1,
+      "leverage_ratio": 7.34
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Singapore",
+      "flow_mbd": 0.82,
+      "consumer_dependency_pct": 55,
+      "producer_export_share_pct": 5.1,
+      "leverage_ratio": 10.78
+    },
+    {
+      "producer": "United States",
+      "consumer": "Singapore",
+      "flow_mbd": 0.07,
+      "consumer_dependency_pct": 5,
+      "producer_export_share_pct": 2.1,
+      "leverage_ratio": 2.34
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "Singapore",
+      "flow_mbd": 0.06,
+      "consumer_dependency_pct": 4,
+      "producer_export_share_pct": 1.2,
+      "leverage_ratio": 3.45
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "Singapore",
+      "flow_mbd": 0.04,
+      "consumer_dependency_pct": 2.5,
+      "producer_export_share_pct": 3.1,
+      "leverage_ratio": 0.82
+    },
+    {
+      "producer": "Other",
+      "consumer": "Singapore",
+      "flow_mbd": 0.5,
+      "consumer_dependency_pct": 33.5,
+      "producer_export_share_pct": 4.2,
+      "leverage_ratio": 8.03
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "United Kingdom",
+      "flow_mbd": 0.03,
+      "consumer_dependency_pct": 2,
+      "producer_export_share_pct": 0.2,
+      "leverage_ratio": 12.07
+    },
+    {
+      "producer": "United States",
+      "consumer": "United Kingdom",
+      "flow_mbd": 0.23,
+      "consumer_dependency_pct": 17.2,
+      "producer_export_share_pct": 6.6,
+      "leverage_ratio": 2.62
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "United Kingdom",
+      "flow_mbd": 0.03,
+      "consumer_dependency_pct": 2.5,
+      "producer_export_share_pct": 0.6,
+      "leverage_ratio": 3.87
+    },
+    {
+      "producer": "European Economic Area",
+      "consumer": "United Kingdom",
+      "flow_mbd": 0.19,
+      "consumer_dependency_pct": 14.3,
+      "producer_export_share_pct": 100,
+      "leverage_ratio": 0.14
+    },
+    {
+      "producer": "Other",
+      "consumer": "United Kingdom",
+      "flow_mbd": 0.85,
+      "consumer_dependency_pct": 64,
+      "producer_export_share_pct": 7.1,
+      "leverage_ratio": 9
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Thailand",
+      "flow_mbd": 0.58,
+      "consumer_dependency_pct": 46.3,
+      "producer_export_share_pct": 3.6,
+      "leverage_ratio": 12.84
+    },
+    {
+      "producer": "United States",
+      "consumer": "Thailand",
+      "flow_mbd": 0.12,
+      "consumer_dependency_pct": 9.5,
+      "producer_export_share_pct": 3.4,
+      "leverage_ratio": 2.79
+    },
+    {
+      "producer": "Other",
+      "consumer": "Thailand",
+      "flow_mbd": 0.53,
+      "consumer_dependency_pct": 42.4,
+      "producer_export_share_pct": 4.4,
+      "leverage_ratio": 9.58
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Pakistan",
+      "flow_mbd": 0.4,
+      "consumer_dependency_pct": 83,
+      "producer_export_share_pct": 2.5,
+      "leverage_ratio": 33.45
+    },
+    {
+      "producer": "Other",
+      "consumer": "Pakistan",
+      "flow_mbd": 0.08,
+      "consumer_dependency_pct": 17,
+      "producer_export_share_pct": 0.7,
+      "leverage_ratio": 24.94
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Philippines",
+      "flow_mbd": 0.23,
+      "consumer_dependency_pct": 50,
+      "producer_export_share_pct": 1.5,
+      "leverage_ratio": 34.16
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "Philippines",
+      "flow_mbd": 0.01,
+      "consumer_dependency_pct": 2,
+      "producer_export_share_pct": 0.2,
+      "leverage_ratio": 10.95
+    },
+    {
+      "producer": "Other",
+      "consumer": "Philippines",
+      "flow_mbd": 0.23,
+      "consumer_dependency_pct": 48,
+      "producer_export_share_pct": 1.9,
+      "leverage_ratio": 25.47
+    }
+  ],
+  "per_scenario": {
+    "hormuz_closure": {
+      "name": "Strait of Hormuz Closure",
+      "global_supply_at_risk_mbd": 17.5,
+      "most_affected_consumers": [
+        "Japan",
+        "Pakistan",
+        "South Korea",
+        "Singapore",
+        "Philippines"
+      ],
+      "price_impact_pct": 50,
+      "duration_months": 3,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent calls from Trump for a naval coalition to secure the Strait of Hormuz, alongside military threats against Iran, indicate heightened tensions and a real possibility of conflict that could lead to a blockade, making this scenario currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "malacca_disruption": {
+      "name": "Strait of Malacca Disruption",
+      "global_supply_at_risk_mbd": 14.8,
+      "most_affected_consumers": [
+        "Philippines",
+        "Indonesia",
+        "Japan",
+        "Singapore",
+        "Thailand"
+      ],
+      "price_impact_pct": 35,
+      "duration_months": 6,
+      "likelihood_tier": "High",
+      "likelihood_rationale": "Recent reports indicate a significant military escalation in the South China Sea, along with a surge in piracy incidents in key straits, suggesting heightened tensions that could disrupt transit through the Strait of Malacca for non-Chinese-flagged vessels.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "russian_sanctions_enforcement": {
+      "name": "Full Russian Oil Sanctions Enforcement",
+      "global_supply_at_risk_mbd": 3.1,
+      "most_affected_consumers": [
+        "India",
+        "China",
+        "European Economic Area",
+        "South Korea",
+        "Singapore"
+      ],
+      "price_impact_pct": 25,
+      "duration_months": 12,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate a significant enforcement of sanctions against Russian oil, with the EU and US intensifying measures, while the shadow fleet's activities suggest ongoing attempts to circumvent these sanctions. This aligns with the scenario of comprehensive sanctions cutting Russian oil exports to zero for participating countries.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "abqaiq_attack": {
+      "name": "Saudi Abqaiq-Scale Infrastructure Attack",
+      "global_supply_at_risk_mbd": 3.2,
+      "most_affected_consumers": [
+        "Japan",
+        "Pakistan",
+        "South Korea",
+        "Singapore",
+        "Philippines"
+      ],
+      "price_impact_pct": 30,
+      "duration_months": 2,
+      "likelihood_tier": "High",
+      "likelihood_rationale": "Recent reports highlight increasing attacks on U.S. allies in the Gulf, with Iran being implicated, suggesting heightened tensions that could lead to significant infrastructure attacks like those on Saudi oil facilities.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "red_sea_blockade": {
+      "name": "Bab el-Mandeb / Red Sea Sustained Blockade",
+      "global_supply_at_risk_mbd": 2.3,
+      "most_affected_consumers": [
+        "European Economic Area",
+        "Canada",
+        "United States",
+        "United Kingdom"
+      ],
+      "price_impact_pct": 15,
+      "duration_months": 6,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate that the Houthis are threatening to disrupt access to the Suez Canal, and shipping companies are already diverting vessels around the Cape of Good Hope due to ongoing tensions in the region, suggesting that the blockade scenario is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "iran_shutdown": {
+      "name": "Iranian Nuclear Crisis Export Shutdown",
+      "global_supply_at_risk_mbd": 1.5,
+      "most_affected_consumers": [
+        "China"
+      ],
+      "price_impact_pct": 20,
+      "duration_months": 6,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent U.S. military strikes on Iran's oil export hub have escalated tensions significantly, with reports indicating a potential retaliatory shutdown of Iranian oil exports and increased threats in the Strait of Hormuz, suggesting that the scenario is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "suez_closure": {
+      "name": "Suez Canal Prolonged Closure",
+      "global_supply_at_risk_mbd": 2.3,
+      "most_affected_consumers": [
+        "European Economic Area",
+        "Canada",
+        "United States",
+        "United Kingdom"
+      ],
+      "price_impact_pct": 12,
+      "duration_months": 3,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "The recent escalation of conflict in the Strait of Hormuz and its spillover into the Indian Ocean, coupled with rising oil and gas prices, indicates that significant disruptions to shipping routes are currently occurring, making the scenario of a prolonged Suez Canal closure highly plausible.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    "venezuelan_collapse": {
+      "name": "Venezuelan Total Production Collapse",
+      "global_supply_at_risk_mbd": 1,
+      "most_affected_consumers": [
+        "Indonesia",
+        "United Kingdom",
+        "Philippines",
+        "Thailand",
+        "European Economic Area"
+      ],
+      "price_impact_pct": 5,
+      "duration_months": 24,
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate that Venezuela's economy is nearing collapse due to a U.S. blockade on oil exports, with PDVSA output dropping significantly. The combination of infrastructure failures, political crises, and intensified sanctions suggests that a complete production collapse is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    }
+  },
+  "global": {
+    "total_spare_capacity_mbd": 5.4,
+    "total_strategic_reserves_billion_barrels": 4.1,
+    "average_hhi": 5781,
+    "consumers_in_critical_concentration": [
+      "Russo-Kazakh",
+      "Japan",
+      "Brazil",
+      "Canada",
+      "Iran",
+      "Indonesia",
+      "Pakistan"
+    ]
+  }
+}

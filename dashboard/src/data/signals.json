@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "fetchedAt": "2026-03-15T16:47:22.655Z",
+    "source": "GDELT GKG v2 Bulk",
+    "windowDays": 14
+  },
+  "signals": [
+    {
+      "scenarioId": "hormuz_closure",
+      "signalLevel": "elevated",
+      "volumeAnomaly": 1.6,
+      "articleCount14d": 1796,
+      "articleCountRecent": 745,
+      "topHeadlines": [
+        {
+          "title": "",
+          "url": "https://investinglive.com:443/commodities/opec-hiked-oil-production-by-206000-bpd-in-sundays-meeting-20260301/",
+          "date": "2026-03-01",
+          "domain": "investinglive.com"
+        },
+        {
+          "title": "strait of hormuz iran closure oil prices shipping b2929802.html",
+          "url": "https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-iran-closure-oil-prices-shipping-b2929802.html",
+          "date": "2026-03-01",
+          "domain": "independent.co.uk"
+        },
+        {
+          "title": "three tankers damaged in gulf as us iran conflict escalates",
+          "url": "https://tribune.com.pk/story/2595266/three-tankers-damaged-in-gulf-as-us-iran-conflict-escalates",
+          "date": "2026-03-01",
+          "domain": "tribune.com.pk"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "malacca_disruption",
+      "signalLevel": "baseline",
+      "volumeAnomaly": 0,
+      "articleCount14d": 0,
+      "articleCountRecent": 0,
+      "topHeadlines": [],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "russian_sanctions_enforcement",
+      "signalLevel": "high",
+      "volumeAnomaly": 3.8,
+      "articleCount14d": 9,
+      "articleCountRecent": 9,
+      "topHeadlines": [
+        {
+          "title": "",
+          "url": "https://www.newcastleherald.com.au/story/9198344/us-easing-of-russia-oil-sanctions-wrong-call-zelenskiy/",
+          "date": "2026-03-13",
+          "domain": "newcastleherald.com.au"
+        },
+        {
+          "title": "",
+          "url": "https://grenadachronicle.com/ukraine-eu-allies-slam-us-decision-to-roll-back-russia-oil-sanctions/",
+          "date": "2026-03-13",
+          "domain": "grenadachronicle.com"
+        },
+        {
+          "title": "",
+          "url": "https://thefrontierpost.com/french-president-macron-says-us-easing-of-russia-oil-sanctions-is-temporary-and-limited/",
+          "date": "2026-03-13",
+          "domain": "thefrontierpost.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "abqaiq_attack",
+      "signalLevel": "baseline",
+      "volumeAnomaly": 1,
+      "articleCount14d": 39,
+      "articleCountRecent": 10,
+      "topHeadlines": [
+        {
+          "title": "qatar halts lng output as mideast strikes continue",
+          "url": "https://asia.nikkei.com/spotlight/iran-tensions/qatar-halts-lng-output-as-mideast-strikes-continue",
+          "date": "2026-03-02",
+          "domain": "nikkei.com"
+        },
+        {
+          "title": "",
+          "url": "https://www.thenationalnews.com/business/energy/2026/03/02/iran-attacks-saudi-oil-qatar-gas/",
+          "date": "2026-03-02",
+          "domain": "thenationalnews.com"
+        },
+        {
+          "title": "",
+          "url": "https://gcaptain.com/iran-strikes-strait-hormuz-oil-supply-threat/",
+          "date": "2026-03-01",
+          "domain": "gcaptain.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "red_sea_blockade",
+      "signalLevel": "baseline",
+      "volumeAnomaly": 0.8,
+      "articleCount14d": 96,
+      "articleCountRecent": 21,
+      "topHeadlines": [
+        {
+          "title": "article_9a500e87 2732 5b2f a2ee 25606947dec5.html",
+          "url": "https://www.smdailyjournal.com/news/national/the-latest-israel-hits-tehran-as-trump-signals-willingness-to-talk-with-iran-s-new/article_9a500e87-2732-5b2f-a2ee-25606947dec5.html",
+          "date": "2026-03-01",
+          "domain": "smdailyjournal.com"
+        },
+        {
+          "title": "",
+          "url": "https://www.cp24.com/news/world/2026/03/01/trump-says-us-has-destroyed-9-iranian-naval-ships-and-largely-destroyed-irans-naval-headquarters-live-updates-here/",
+          "date": "2026-03-01",
+          "domain": "cp24.com"
+        },
+        {
+          "title": "",
+          "url": "https://www.reviewonline.com/news/local-news/2026/03/the-latest-israel-hits-tehran-as-trump-signals-willingness-to-talk-with-irans-new-leaders/",
+          "date": "2026-03-01",
+          "domain": "reviewonline.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "iran_shutdown",
+      "signalLevel": "high",
+      "volumeAnomaly": 3.8,
+      "articleCount14d": 2,
+      "articleCountRecent": 2,
+      "topHeadlines": [
+        {
+          "title": "",
+          "url": "https://www.nwaonline.com/news/2026/mar/14/sites-on-island-key-to-iran-oil-exports-struck/",
+          "date": "2026-03-14",
+          "domain": "nwaonline.com"
+        },
+        {
+          "title": "129569497.cms",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/kharg-island-struck-by-us-is-key-hub-for-iran-oil-exports/articleshow/129569497.cms",
+          "date": "2026-03-14",
+          "domain": "indiatimes.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "suez_closure",
+      "signalLevel": "baseline",
+      "volumeAnomaly": 0,
+      "articleCount14d": 0,
+      "articleCountRecent": 0,
+      "topHeadlines": [],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "venezuelan_collapse",
+      "signalLevel": "baseline",
+      "volumeAnomaly": 1.2,
+      "articleCount14d": 40,
+      "articleCountRecent": 13,
+      "topHeadlines": [
+        {
+          "title": "us turns up heat on venezuela with threat to indict new leader delcy rodriguez ce7e5cd2de80f125",
+          "url": "https://www.marketscreener.com/news/us-turns-up-heat-on-venezuela-with-threat-to-indict-new-leader-delcy-rodriguez-ce7e5cd2de80f125",
+          "date": "2026-03-03",
+          "domain": "marketscreener.com"
+        },
+        {
+          "title": "exclusive chevron has the clearest line of sight in venezuela recovery",
+          "url": "https://www.benzinga.com/markets/commodities/26/03/50980675/exclusive-chevron-has-the-clearest-line-of-sight-in-venezuela-recovery",
+          "date": "2026-03-02",
+          "domain": "benzinga.com"
+        },
+        {
+          "title": "",
+          "url": "https://gcaptain.com/iran-strikes-strait-hormuz-oil-supply-threat/",
+          "date": "2026-03-01",
+          "domain": "gcaptain.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    },
+    {
+      "scenarioId": "general_oil_disruption",
+      "signalLevel": "high",
+      "volumeAnomaly": 3,
+      "articleCount14d": 273,
+      "articleCountRecent": 222,
+      "topHeadlines": [
+        {
+          "title": "oil tanker attacked off coast of us ally",
+          "url": "http://www.greekherald.com/news/278897958/oil-tanker-attacked-off-coast-of-us-ally",
+          "date": "2026-03-02",
+          "domain": "greekherald.com"
+        },
+        {
+          "title": "oil tanker attacked off muscat coast one crew member killed",
+          "url": "https://www.omanobserver.om/article/1185328/oman/governorates/oil-tanker-attacked-off-muscat-coast-one-crew-member-killed",
+          "date": "2026-03-02",
+          "domain": "omanobserver.om"
+        },
+        {
+          "title": "",
+          "url": "https://www.siasat.com/india-sees-no-immediate-oil-supply-disruption-despite-gulf-tensions-3391734/",
+          "date": "2026-03-01",
+          "domain": "siasat.com"
+        }
+      ],
+      "fetchedAt": "2026-03-15T16:47:22.655Z"
+    }
+  ]
+}

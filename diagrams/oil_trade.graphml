@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphstruct.org/xmlns"
+         xmlns:y="http://www.yworks.com/xml/graphml"
+         xmlns:yed="http://www.yworks.com/xml/yed/3"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphstruct.org/xmlns
+                             http://graphml.graphstruct.org/xmlns/1.0/graphml.xsd">
+  <!-- data attributes (usable by Gephi / NetworkX / Cytoscape) -->
+  <key id="d_label"      for="node" attr.name="label"             attr.type="string"/>
+  <key id="d_alignment"  for="node" attr.name="alignment"         attr.type="string"/>
+  <key id="d_color"      for="node" attr.name="color"             attr.type="string"/>
+  <key id="d_self_pct"   for="node" attr.name="self_produced_pct" attr.type="double"/>
+  <key id="d_node_type"  for="node" attr.name="node_type"         attr.type="string"/>
+  <key id="d_supply_pct" for="edge" attr.name="supply_pct"        attr.type="double"/>
+  <key id="d_edge_color" for="edge" attr.name="color"             attr.type="string"/>
+  <!-- yEd visual keys -->
+  <key for="node" id="d_ng" yfiles.type="nodegraphics"/>
+  <key for="edge" id="d_eg" yfiles.type="edgegraphics"/>
+  <graph id="OilTrade" edgedefault="directed">
+    <node id="US">
+      <data key="d_label">United States 100.0%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">United States
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="China">
+      <data key="d_label">China 32.6%</data>
+      <data key="d_alignment">Chinese Sphere</data>
+      <data key="d_color">#B2182B</data>
+      <data key="d_self_pct">32.6</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="100.4" width="100.4" x="0.0" y="0.0"/>
+          <y:Fill color="#B2182B" transparent="false"/>
+          <y:BorderStyle color="#B2182B" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">China
+32.6%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="EEA">
+      <data key="d_label">EEA 27.2%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">27.2</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="103.7" width="103.7" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">EEA
+27.2%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="India">
+      <data key="d_label">India 16.9%</data>
+      <data key="d_alignment">Non-Aligned</data>
+      <data key="d_color">#1B7837</data>
+      <data key="d_self_pct">16.9</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="109.9" width="109.9" x="0.0" y="0.0"/>
+          <y:Fill color="#1B7837" transparent="false"/>
+          <y:BorderStyle color="#1B7837" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">India
+16.9%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="RussoKazakh">
+      <data key="d_label">Russo-Kazakh 100.0%</data>
+      <data key="d_alignment">Russian Sphere</data>
+      <data key="d_color">#762A83</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#762A83" transparent="false"/>
+          <y:BorderStyle color="#762A83" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Russo-Kazakh
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Japan">
+      <data key="d_label">Japan 3.2%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">3.2</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="118.1" width="118.1" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Japan
+3.2%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="SouthKorea">
+      <data key="d_label">South Korea 3.9%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">3.9</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="117.7" width="117.7" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">South Korea
+3.9%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Brazil">
+      <data key="d_label">Brazil 100.0%</data>
+      <data key="d_alignment">Western-Leaning</data>
+      <data key="d_color">#4EB3D3</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#4EB3D3" transparent="false"/>
+          <y:BorderStyle color="#4EB3D3" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">Brazil
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Canada">
+      <data key="d_label">Canada 100.0%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Canada
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Iran">
+      <data key="d_label">Iran 100.0%</data>
+      <data key="d_alignment">Sanctioned</data>
+      <data key="d_color">#2D2D2D</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#2D2D2D" transparent="false"/>
+          <y:BorderStyle color="#2D2D2D" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Iran
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Mexico">
+      <data key="d_label">Mexico 100.0%</data>
+      <data key="d_alignment">Western-Leaning</data>
+      <data key="d_color">#4EB3D3</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#4EB3D3" transparent="false"/>
+          <y:BorderStyle color="#4EB3D3" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">Mexico
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Indonesia">
+      <data key="d_label">Indonesia 51.6%</data>
+      <data key="d_alignment">Non-Aligned</data>
+      <data key="d_color">#1B7837</data>
+      <data key="d_self_pct">51.6</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="89.0" width="89.0" x="0.0" y="0.0"/>
+          <y:Fill color="#1B7837" transparent="false"/>
+          <y:BorderStyle color="#1B7837" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Indonesia
+51.6%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Singapore">
+      <data key="d_label">Singapore 1.4%</data>
+      <data key="d_alignment">Western-Leaning</data>
+      <data key="d_color">#4EB3D3</data>
+      <data key="d_self_pct">1.4</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="119.2" width="119.2" x="0.0" y="0.0"/>
+          <y:Fill color="#4EB3D3" transparent="false"/>
+          <y:BorderStyle color="#4EB3D3" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">Singapore
+1.4%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="UK">
+      <data key="d_label">United Kingdom 55.5%</data>
+      <data key="d_alignment">Western Alliance</data>
+      <data key="d_color">#2166AC</data>
+      <data key="d_self_pct">55.5</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="86.7" width="86.7" x="0.0" y="0.0"/>
+          <y:Fill color="#2166AC" transparent="false"/>
+          <y:BorderStyle color="#2166AC" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">United Kingdom
+55.5%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Thailand">
+      <data key="d_label">Thailand 33.4%</data>
+      <data key="d_alignment">Non-Aligned</data>
+      <data key="d_color">#1B7837</data>
+      <data key="d_self_pct">33.4</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="100.0" width="100.0" x="0.0" y="0.0"/>
+          <y:Fill color="#1B7837" transparent="false"/>
+          <y:BorderStyle color="#1B7837" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="13" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Thailand
+33.4%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Pakistan">
+      <data key="d_label">Pakistan 17.0%</data>
+      <data key="d_alignment">Chinese Sphere</data>
+      <data key="d_color">#B2182B</data>
+      <data key="d_self_pct">17.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="109.8" width="109.8" x="0.0" y="0.0"/>
+          <y:Fill color="#B2182B" transparent="false"/>
+          <y:BorderStyle color="#B2182B" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#FFFFFF">Pakistan
+17.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Philippines">
+      <data key="d_label">Philippines 3.0%</data>
+      <data key="d_alignment">Western-Leaning</data>
+      <data key="d_color">#4EB3D3</data>
+      <data key="d_self_pct">3.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="118.2" width="118.2" x="0.0" y="0.0"/>
+          <y:Fill color="#4EB3D3" transparent="false"/>
+          <y:BorderStyle color="#4EB3D3" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">Philippines
+3.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="MENA">
+      <data key="d_label">MENA ex-Iran 100.0%</data>
+      <data key="d_alignment">Swing</data>
+      <data key="d_color">#E08214</data>
+      <data key="d_self_pct">100.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="60.0" width="60.0" x="0.0" y="0.0"/>
+          <y:Fill color="#E08214" transparent="false"/>
+          <y:BorderStyle color="#E08214" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">MENA ex-Iran
+100.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <node id="Other">
+      <data key="d_label">Other Producers 29.0%</data>
+      <data key="d_alignment">Mixed / Other</data>
+      <data key="d_color">#999999</data>
+      <data key="d_self_pct">29.0</data>
+      <data key="d_node_type">consumer</data>
+      <data key="d_ng">
+        <y:ShapeNode>
+          <y:Geometry height="102.6" width="102.6" x="0.0" y="0.0"/>
+          <y:Fill color="#999999" transparent="false"/>
+          <y:BorderStyle color="#999999" type="line" width="1.0"/>
+          <y:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" textColor="#1A1A1A">Other Producers
+29.0%</y:NodeLabel>
+          <y:Shape type="ellipse"/>
+        </y:ShapeNode>
+      </data>
+    </node>
+    <edge id="e0" source="MENA" target="US">
+      <data key="d_supply_pct">2.9</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="Canada" target="US">
+      <data key="d_supply_pct">24.5</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="1.8"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">24.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="Mexico" target="US">
+      <data key="d_supply_pct">3.3</data>
+      <data key="d_edge_color">#4EB3D3</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#4EB3D3" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="Other" target="US">
+      <data key="d_supply_pct">2.4</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="MENA" target="China">
+      <data key="d_supply_pct">29.5</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="2.1"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">29.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="Iran" target="China">
+      <data key="d_supply_pct">8.9</data>
+      <data key="d_edge_color">#2D2D2D</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2D2D2D" type="line" width="0.9"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="RussoKazakh" target="China">
+      <data key="d_supply_pct">13.9</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="1.2"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#762A83">13.9%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="Brazil" target="China">
+      <data key="d_supply_pct">3.1</data>
+      <data key="d_edge_color">#4EB3D3</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#4EB3D3" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="Other" target="China">
+      <data key="d_supply_pct">11.5</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">11.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e9" source="MENA" target="EEA">
+      <data key="d_supply_pct">15.3</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="1.3"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">15.3%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e10" source="US" target="EEA">
+      <data key="d_supply_pct">11.2</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="1.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">11.2%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e11" source="RussoKazakh" target="EEA">
+      <data key="d_supply_pct">7.7</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="0.8"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e12" source="Brazil" target="EEA">
+      <data key="d_supply_pct">3.6</data>
+      <data key="d_edge_color">#4EB3D3</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#4EB3D3" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e13" source="Other" target="EEA">
+      <data key="d_supply_pct">33.5</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="2.3"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">33.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e14" source="MENA" target="India">
+      <data key="d_supply_pct">38.5</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="2.6"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">38.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e15" source="US" target="India">
+      <data key="d_supply_pct">2.8</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e16" source="RussoKazakh" target="India">
+      <data key="d_supply_pct">30.5</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="2.1"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#762A83">30.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e17" source="Other" target="India">
+      <data key="d_supply_pct">27.1</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="1.9"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">27.1%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e18" source="MENA" target="Japan">
+      <data key="d_supply_pct">87.7</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="5.3"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">87.7%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e19" source="US" target="Japan">
+      <data key="d_supply_pct">3.4</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e20" source="Other" target="Japan">
+      <data key="d_supply_pct">8.1</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="0.9"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e21" source="MENA" target="SouthKorea">
+      <data key="d_supply_pct">55.5</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="3.5"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">55.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e22" source="US" target="SouthKorea">
+      <data key="d_supply_pct">14.4</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="1.2"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">14.4%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e23" source="RussoKazakh" target="SouthKorea">
+      <data key="d_supply_pct">5.7</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="0.7"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e24" source="Other" target="SouthKorea">
+      <data key="d_supply_pct">20.7</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="1.6"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">20.7%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e25" source="MENA" target="Canada">
+      <data key="d_supply_pct">3.4</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e26" source="US" target="Canada">
+      <data key="d_supply_pct">8.6</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.9"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e27" source="Other" target="Canada">
+      <data key="d_supply_pct">3.0</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e28" source="US" target="Mexico">
+      <data key="d_supply_pct">47.0</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="3.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">47.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e29" source="MENA" target="Indonesia">
+      <data key="d_supply_pct">16.0</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="1.3"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">16.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e30" source="US" target="Indonesia">
+      <data key="d_supply_pct">2.5</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e31" source="Other" target="Indonesia">
+      <data key="d_supply_pct">81.5</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="5.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">81.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e32" source="MENA" target="Singapore">
+      <data key="d_supply_pct">55.0</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="3.5"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">55.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e33" source="US" target="Singapore">
+      <data key="d_supply_pct">5.0</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.7"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e34" source="RussoKazakh" target="Singapore">
+      <data key="d_supply_pct">4.0</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="0.6"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e35" source="Brazil" target="Singapore">
+      <data key="d_supply_pct">2.5</data>
+      <data key="d_edge_color">#4EB3D3</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#4EB3D3" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e36" source="Other" target="Singapore">
+      <data key="d_supply_pct">33.5</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="2.3"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">33.5%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e37" source="MENA" target="UK">
+      <data key="d_supply_pct">2.0</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e38" source="US" target="UK">
+      <data key="d_supply_pct">17.2</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="1.4"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">17.2%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e39" source="RussoKazakh" target="UK">
+      <data key="d_supply_pct">2.5</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e40" source="EEA" target="UK">
+      <data key="d_supply_pct">14.3</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="1.2"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#2166AC">14.3%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e41" source="Other" target="UK">
+      <data key="d_supply_pct">64.0</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="4.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">64.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e42" source="MENA" target="Thailand">
+      <data key="d_supply_pct">46.3</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="3.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">46.3%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e43" source="US" target="Thailand">
+      <data key="d_supply_pct">9.5</data>
+      <data key="d_edge_color">#2166AC</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#2166AC" type="line" width="0.9"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e44" source="Other" target="Thailand">
+      <data key="d_supply_pct">42.4</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="2.8"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">42.4%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e45" source="MENA" target="Pakistan">
+      <data key="d_supply_pct">83.0</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="5.0"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">83.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e46" source="Other" target="Pakistan">
+      <data key="d_supply_pct">17.0</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="1.4"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">17.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e47" source="MENA" target="Philippines">
+      <data key="d_supply_pct">50.0</data>
+      <data key="d_edge_color">#E08214</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#E08214" type="line" width="3.2"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#E08214">50.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e48" source="RussoKazakh" target="Philippines">
+      <data key="d_supply_pct">2.0</data>
+      <data key="d_edge_color">#762A83</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#762A83" type="line" width="0.5"/>
+          <y:Arrows source="none" target="standard"/>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e49" source="Other" target="Philippines">
+      <data key="d_supply_pct">48.0</data>
+      <data key="d_edge_color">#999999</data>
+      <data key="d_eg">
+        <y:PolyLineEdge>
+          <y:LineStyle color="#999999" type="line" width="3.1"/>
+          <y:Arrows source="none" target="standard"/>
+          <y:EdgeLabel visible="true" textColor="#999999">48.0%</y:EdgeLabel>
+        </y:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+</graphml>

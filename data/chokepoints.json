@@ -1,0 +1,501 @@
+{
+  "metadata": {
+    "description": "Maritime chokepoint profiles and producer-consumer trade route dependencies (2024 data)",
+    "route_threshold_pct": 2.0,
+    "sources": [
+      "EIA - World Oil Transit Chokepoints analysis",
+      "UNCTAD Review of Maritime Transport",
+      "S&P Global Platts shipping route data",
+      "Lloyd's List Intelligence"
+    ],
+    "notes": [
+      "Routes listed for all producer-consumer pairs with supply_pct >= 2% in trade_matrix.json, excluding domestic self-supply.",
+      "Pipeline flows have transport_mode 'pipeline' and empty chokepoint arrays.",
+      "Mixed-mode flows (pipeline-to-port then tanker) list only the maritime chokepoints.",
+      "'Other' producer routes approximated assuming West Africa (Angola, Nigeria) as predominant source region.",
+      "Alternative routes reflect the most likely rerouting option if primary chokepoint is blocked."
+    ]
+  },
+  "profiles": [
+    {
+      "name": "Strait of Hormuz",
+      "throughput_mbd": 21.0,
+      "share_of_seaborne_pct": 21,
+      "alternative_route": "East-West Pipeline to Yanbu (Saudi, 5 mbd capacity) or UAE Habshan-Fujairah pipeline (1.5 mbd); no full maritime alternative",
+      "alternative_added_days": null,
+      "recent_disruptions": [
+        "Tanker War 1987-88 (Iran-Iraq, mine and missile attacks on tankers)",
+        "Abqaiq/Khurais drone attack Sep 2019 (5.7 mbd briefly offline)",
+        "Seizure of MT Stena Impero Jul 2019",
+        "Iran-Israel tensions Apr/Oct 2024 (threat posture, no closure)"
+      ]
+    },
+    {
+      "name": "Strait of Malacca",
+      "throughput_mbd": 16.0,
+      "share_of_seaborne_pct": 16,
+      "alternative_route": "Lombok Strait or Sunda Strait (both in Indonesia)",
+      "alternative_added_days": 3,
+      "recent_disruptions": [
+        "Piracy incidents (ongoing, reduced since trilateral patrols 2004+)",
+        "South China Sea militarization raising transit risk concerns"
+      ]
+    },
+    {
+      "name": "Suez Canal + SUMED Pipeline",
+      "throughput_mbd": 7.5,
+      "share_of_seaborne_pct": 7,
+      "alternative_route": "Cape of Good Hope",
+      "alternative_added_days": 12,
+      "recent_disruptions": [
+        "Ever Given grounding Mar 2021 (6 days blocked)",
+        "Houthi Red Sea attacks 2023-24 (major rerouting via Cape)"
+      ]
+    },
+    {
+      "name": "Bab el-Mandeb",
+      "throughput_mbd": 6.2,
+      "share_of_seaborne_pct": 6,
+      "alternative_route": "Cape of Good Hope (same as Suez alternative; Bab el-Mandeb and Suez are coupled)",
+      "alternative_added_days": 12,
+      "recent_disruptions": [
+        "Houthi anti-ship missile and drone attacks 2023-24 (multiple tankers hit)",
+        "USS Cole attack Oct 2000 (terrorism risk precedent)"
+      ]
+    },
+    {
+      "name": "Turkish Straits",
+      "throughput_mbd": 3.2,
+      "share_of_seaborne_pct": 3,
+      "alternative_route": "BTC Pipeline (Baku-Tbilisi-Ceyhan) or CPC Pipeline to Novorossiysk bypass; no maritime alternative for Black Sea exit",
+      "alternative_added_days": null,
+      "recent_disruptions": [
+        "Chronic congestion; Turkish bylaw restrictions on large tankers",
+        "Russia-Ukraine war 2022+ (mine risk in western Black Sea)"
+      ]
+    },
+    {
+      "name": "Danish Straits",
+      "throughput_mbd": 3.2,
+      "share_of_seaborne_pct": 3,
+      "alternative_route": "No practical maritime alternative for Baltic Sea exit; pipeline alternatives (Nord Stream, Druzhba) for some volumes",
+      "alternative_added_days": null,
+      "recent_disruptions": [
+        "Nord Stream pipeline sabotage Sep 2022 (increased tanker dependency through straits)",
+        "GPS jamming/spoofing incidents in Baltic 2023-24"
+      ]
+    },
+    {
+      "name": "Panama Canal",
+      "throughput_mbd": 1.0,
+      "share_of_seaborne_pct": 1,
+      "alternative_route": "Cape Horn or Strait of Magellan",
+      "alternative_added_days": 8,
+      "recent_disruptions": [
+        "Severe drought 2023-24 (draft restrictions, transit slots cut by 40%)"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "United States",
+      "supply_pct": 2.9,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Bab el-Mandeb", "Suez Canal + SUMED Pipeline"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "Canada",
+      "consumer": "United States",
+      "supply_pct": 24.5,
+      "transport_mode": "pipeline",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Mexico",
+      "consumer": "United States",
+      "supply_pct": 3.3,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "United States",
+      "supply_pct": 2.4,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "China",
+      "supply_pct": 29.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "Iran",
+      "consumer": "China",
+      "supply_pct": 8.9,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "China",
+      "supply_pct": 13.9,
+      "transport_mode": "pipeline",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "China",
+      "supply_pct": 3.1,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "China",
+      "supply_pct": 11.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "European Economic Area",
+      "supply_pct": 15.3,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Bab el-Mandeb", "Suez Canal + SUMED Pipeline"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "European Economic Area",
+      "supply_pct": 11.2,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "European Economic Area",
+      "supply_pct": 7.7,
+      "transport_mode": "mixed",
+      "primary_route_chokepoints": ["Danish Straits"],
+      "alternative_route_chokepoints": ["Turkish Straits"]
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "European Economic Area",
+      "supply_pct": 3.6,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "European Economic Area",
+      "supply_pct": 33.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "India",
+      "supply_pct": 38.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "India",
+      "supply_pct": 2.8,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "India",
+      "supply_pct": 30.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Danish Straits"],
+      "alternative_route_chokepoints": ["Turkish Straits"]
+    },
+    {
+      "producer": "Other",
+      "consumer": "India",
+      "supply_pct": 27.1,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Japan",
+      "supply_pct": 87.7,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "Japan",
+      "supply_pct": 3.4,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Japan",
+      "supply_pct": 8.1,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "South Korea",
+      "supply_pct": 55.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "South Korea",
+      "supply_pct": 14.4,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "South Korea",
+      "supply_pct": 5.7,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "South Korea",
+      "supply_pct": 20.7,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Canada",
+      "supply_pct": 3.4,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Bab el-Mandeb", "Suez Canal + SUMED Pipeline"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "Canada",
+      "supply_pct": 8.6,
+      "transport_mode": "pipeline",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Canada",
+      "supply_pct": 3.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "United States",
+      "consumer": "Mexico",
+      "supply_pct": 47.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Indonesia",
+      "supply_pct": 16.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "Indonesia",
+      "supply_pct": 2.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Indonesia",
+      "supply_pct": 81.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Singapore",
+      "supply_pct": 55.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "Singapore",
+      "supply_pct": 5.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "Singapore",
+      "supply_pct": 4.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Danish Straits"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Brazil",
+      "consumer": "Singapore",
+      "supply_pct": 2.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Singapore",
+      "supply_pct": 33.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "United Kingdom",
+      "supply_pct": 2.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Bab el-Mandeb", "Suez Canal + SUMED Pipeline"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "United Kingdom",
+      "supply_pct": 17.2,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "United Kingdom",
+      "supply_pct": 2.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Danish Straits"],
+      "alternative_route_chokepoints": ["Turkish Straits"]
+    },
+    {
+      "producer": "European Economic Area",
+      "consumer": "United Kingdom",
+      "supply_pct": 14.3,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "United Kingdom",
+      "supply_pct": 64.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Thailand",
+      "supply_pct": 46.3,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "United States",
+      "consumer": "Thailand",
+      "supply_pct": 9.5,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Thailand",
+      "supply_pct": 42.4,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Pakistan",
+      "supply_pct": 83.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "Other",
+      "consumer": "Pakistan",
+      "supply_pct": 17.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "MENA ex-Iran",
+      "consumer": "Philippines",
+      "supply_pct": 50.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Hormuz", "Strait of Malacca"],
+      "alternative_route_chokepoints": ["Strait of Hormuz"]
+    },
+    {
+      "producer": "Russo-Kazakh",
+      "consumer": "Philippines",
+      "supply_pct": 2.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": [],
+      "alternative_route_chokepoints": []
+    },
+    {
+      "producer": "Other",
+      "consumer": "Philippines",
+      "supply_pct": 48.0,
+      "transport_mode": "tanker",
+      "primary_route_chokepoints": ["Strait of Malacca"],
+      "alternative_route_chokepoints": []
+    }
+  ]
+}

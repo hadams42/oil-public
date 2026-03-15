@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "description": "Pre-built disruption scenarios for oil supply risk simulation (2024 baseline)",
+    "year": 2024,
+    "trigger_types": {
+      "chokepoint": "Disrupts all maritime flows transiting listed chokepoints by supply_reduction_pct",
+      "producer": "Reduces listed producers' output/exports by supply_reduction_pct"
+    },
+    "likelihood_tiers": {
+      "Low": "< 5% probability in next 12 months",
+      "Moderate": "5-20% probability in next 12 months",
+      "High": "> 20% probability in next 12 months",
+      "Active": "Scenario is currently unfolding or partially materialized"
+    },
+    "sources": [
+      "CSIS analysis of maritime security scenarios",
+      "IEA World Energy Outlook disruption scenario modeling",
+      "Council on Foreign Relations Contingency Planning Memoranda",
+      "RAND Corporation oil supply disruption studies"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "hormuz_closure",
+      "name": "Strait of Hormuz Closure",
+      "description": "Full blockade of the Strait of Hormuz due to Iran-US military escalation or Iranian mining/anti-ship missile campaign, halting all tanker transit",
+      "trigger_type": "chokepoint",
+      "affected_chokepoints": [
+        "Strait of Hormuz"
+      ],
+      "affected_producers": [],
+      "supply_reduction_pct": 100,
+      "duration_months": 3,
+      "price_impact_pct": 50,
+      "historical_precedent": "1987-88 Tanker War (partial disruption, ~2 mbd impacted); no full closure precedent",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent calls from Trump for a naval coalition to secure the Strait of Hormuz, alongside military threats against Iran, indicate heightened tensions and a real possibility of conflict that could lead to a blockade, making this scenario currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "malacca_disruption",
+      "name": "Strait of Malacca Disruption",
+      "description": "South China Sea military escalation (Taiwan contingency or territorial clash) disrupts transit through the Strait of Malacca for non-Chinese-flagged vessels",
+      "trigger_type": "chokepoint",
+      "affected_chokepoints": [
+        "Strait of Malacca"
+      ],
+      "affected_producers": [],
+      "supply_reduction_pct": 80,
+      "duration_months": 6,
+      "price_impact_pct": 35,
+      "historical_precedent": "No direct precedent; 2016 South China Sea arbitration ruling defiance as diplomatic benchmark",
+      "likelihood_tier": "High",
+      "likelihood_rationale": "Recent reports indicate a significant military escalation in the South China Sea, along with a surge in piracy incidents in key straits, suggesting heightened tensions that could disrupt transit through the Strait of Malacca for non-Chinese-flagged vessels.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "russian_sanctions_enforcement",
+      "name": "Full Russian Oil Sanctions Enforcement",
+      "description": "Western coalition enforces comprehensive sanctions cutting all Russian crude and product exports to zero for participating countries; India and China continue purchases at reduced volumes",
+      "trigger_type": "producer",
+      "affected_chokepoints": [],
+      "affected_producers": [
+        "Russo-Kazakh"
+      ],
+      "supply_reduction_pct": 60,
+      "duration_months": 12,
+      "price_impact_pct": 25,
+      "historical_precedent": "2022 EU embargo + G7 price cap (partial; Russia redirected ~2 mbd to Asia); Iran maximum pressure 2018-20",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate a significant enforcement of sanctions against Russian oil, with the EU and US intensifying measures, while the shadow fleet's activities suggest ongoing attempts to circumvent these sanctions. This aligns with the scenario of comprehensive sanctions cutting Russian oil exports to zero for participating countries.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "abqaiq_attack",
+      "name": "Saudi Abqaiq-Scale Infrastructure Attack",
+      "description": "Major drone/missile attack on Saudi oil processing infrastructure (Abqaiq, Ras Tanura, or Yanbu), temporarily disabling 5+ mbd of Saudi production capacity",
+      "trigger_type": "producer",
+      "affected_chokepoints": [],
+      "affected_producers": [
+        "MENA ex-Iran"
+      ],
+      "supply_reduction_pct": 20,
+      "duration_months": 2,
+      "price_impact_pct": 30,
+      "historical_precedent": "Abqaiq/Khurais drone attack Sep 2019 (5.7 mbd offline; restored within 2 weeks due to redundancy)",
+      "likelihood_tier": "High",
+      "likelihood_rationale": "Recent reports highlight increasing attacks on U.S. allies in the Gulf, with Iran being implicated, suggesting heightened tensions that could lead to significant infrastructure attacks like those on Saudi oil facilities.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "red_sea_blockade",
+      "name": "Bab el-Mandeb / Red Sea Sustained Blockade",
+      "description": "Houthi forces or state actors sustain anti-shipping campaign blocking safe transit through Bab el-Mandeb, forcing all Red Sea/Suez traffic via Cape of Good Hope",
+      "trigger_type": "chokepoint",
+      "affected_chokepoints": [
+        "Bab el-Mandeb",
+        "Suez Canal + SUMED Pipeline"
+      ],
+      "affected_producers": [],
+      "supply_reduction_pct": 100,
+      "duration_months": 6,
+      "price_impact_pct": 15,
+      "historical_precedent": "Houthi Red Sea attacks 2023-24 (partial rerouting; ~60% of Suez oil traffic diverted to Cape); Suez closure 1967-75",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate that the Houthis are threatening to disrupt access to the Suez Canal, and shipping companies are already diverting vessels around the Cape of Good Hope due to ongoing tensions in the region, suggesting that the blockade scenario is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "iran_shutdown",
+      "name": "Iranian Nuclear Crisis Export Shutdown",
+      "description": "Military strikes on Iranian nuclear facilities trigger retaliatory shutdown of Iranian oil exports and possible Hormuz harassment; Iran exports drop to near zero",
+      "trigger_type": "producer",
+      "affected_chokepoints": [],
+      "affected_producers": [
+        "Iran"
+      ],
+      "supply_reduction_pct": 100,
+      "duration_months": 6,
+      "price_impact_pct": 20,
+      "historical_precedent": "Maximum pressure sanctions 2018-20 reduced Iran exports to ~0.4 mbd; 1979 revolution cut exports from 5.5 to 1.5 mbd",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent U.S. military strikes on Iran's oil export hub have escalated tensions significantly, with reports indicating a potential retaliatory shutdown of Iranian oil exports and increased threats in the Strait of Hormuz, suggesting that the scenario is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "suez_closure",
+      "name": "Suez Canal Prolonged Closure",
+      "description": "Physical obstruction, Egyptian political instability, or military conflict closes the Suez Canal for an extended period, forcing all traffic via Cape of Good Hope",
+      "trigger_type": "chokepoint",
+      "affected_chokepoints": [
+        "Suez Canal + SUMED Pipeline"
+      ],
+      "affected_producers": [],
+      "supply_reduction_pct": 100,
+      "duration_months": 3,
+      "price_impact_pct": 12,
+      "historical_precedent": "Suez Crisis 1956 (closed 5 months); Six-Day War 1967 (closed 8 years); Ever Given grounding 2021 (6 days)",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "The recent escalation of conflict in the Strait of Hormuz and its spillover into the Indian Ocean, coupled with rising oil and gas prices, indicates that significant disruptions to shipping routes are currently occurring, making the scenario of a prolonged Suez Canal closure highly plausible.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    },
+    {
+      "id": "venezuelan_collapse",
+      "name": "Venezuelan Total Production Collapse",
+      "description": "Complete collapse of Venezuelan oil production due to infrastructure failure, political crisis, or tightened sanctions; PDVSA output drops to near zero",
+      "trigger_type": "producer",
+      "affected_chokepoints": [],
+      "affected_producers": [
+        "Other"
+      ],
+      "supply_reduction_pct": 8,
+      "duration_months": 24,
+      "price_impact_pct": 5,
+      "historical_precedent": "Venezuelan production decline from 3.2 mbd (1998) to 0.7 mbd (2020); partial recovery to 0.9 mbd by 2024",
+      "likelihood_tier": "Active",
+      "likelihood_rationale": "Recent reports indicate that Venezuela's economy is nearing collapse due to a U.S. blockade on oil exports, with PDVSA output dropping significantly. The combination of infrastructure failures, political crises, and intensified sanctions suggests that a complete production collapse is currently unfolding.",
+      "likelihood_updated_at": "2026-03-15T16:48:26.923Z"
+    }
+  ]
+}

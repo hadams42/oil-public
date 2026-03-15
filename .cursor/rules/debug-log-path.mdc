@@ -1,0 +1,12 @@
+---
+description: Debug log files are always located in the .cursor/ directory, not the workspace root
+alwaysApply: true
+---
+
+# Debug Log File Location
+
+Debug log files (e.g. `debug-*.log`) are stored in `.cursor/` relative to the workspace root.
+
+- The log path `debug-XXXX.log` resolves to `<workspace>/.cursor/debug-XXXX.log`
+- When reading or deleting debug logs, always prepend `.cursor/` to the path
+- Example: `debug-0f3215.log` → `C:\Users\ekoester\source\repos\oil\.cursor\debug-0f3215.log`

@@ -1,0 +1,54 @@
+---
+description: Tailwind CSS v4 + shadcn/ui styling patterns, responsive design, and accessibility
+globs: dashboard/src/**/*.tsx,dashboard/src/**/*.css
+alwaysApply: false
+---
+
+# UI and Styling Patterns
+
+## Tailwind CSS v4
+
+- Import via `@import "tailwindcss"` in `index.css`
+- Configure through `@tailwindcss/vite` plugin -- there is no `tailwind.config.js`
+- Use `@theme` directive in CSS for custom design tokens if needed
+
+## shadcn/ui
+
+Use shadcn components for all interactive UI: Button, Card, Select, Tabs, Sheet, Badge, Slider, Toggle, ToggleGroup, Tooltip, Separator, Table, ScrollArea. Do not build custom versions of components shadcn already provides.
+
+## Color System
+
+- Alignment colors: `ALIGNMENT_COLORS` map in `@/lib/colors.ts` (canonical source)
+- HHI tier colors: green (#22c55e) / yellow (#eab308) / orange (#f97316) / red (#ef4444)
+- Stability tier colors: same green/yellow/orange/red scale
+- Likelihood colors: blue (#3b82f6) / yellow (#eab308) / red (#ef4444)
+- Charts always pull colors from `@/lib/colors.ts` -- never hardcode hex values in components
+
+## Dark Mode
+
+- Default: `<html class="dark">`
+- Toggle stores preference in localStorage, adds/removes `dark` class on `<html>`
+- shadcn CSS variables handle component theming automatically
+- Use `dark:` prefix for any custom Tailwind utilities that need theme awareness
+- Never hardcode light-only colors; always provide dark-mode variants
+
+## Responsive Breakpoints
+
+| Breakpoint | Width | Sidebar | Layout |
+|------------|-------|---------|--------|
+| Mobile | < 768px | Hidden (Sheet drawer) | Single column |
+| Tablet | 768-1023px | Collapsed to icons | Charts stack vertically |
+| Desktop | >= 1024px | Full sidebar | Multi-column grids |
+
+## Chart Containers
+
+- Wrap every chart in a shadcn Card with consistent padding (`p-4` or `p-6`)
+- Use `aspect-video` or explicit height for chart areas
+- Always use Recharts `<ResponsiveContainer width="100%">`
+
+## Accessibility
+
+- All interactive elements must have visible focus rings
+- Charts must have `aria-label` describing the data they present
+- Color is never the sole information channel -- always pair with text, icons, or patterns
+- Keyboard navigation must work for all interactive elements

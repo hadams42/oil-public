@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "description": "Energy transition metrics per consumer indicating direction and pace of oil demand reduction (2024 data)",
+    "year": 2024,
+    "sources": [
+      "IEA Global EV Outlook 2024",
+      "BloombergNEF Electric Vehicle Outlook",
+      "BP/Energy Institute Statistical Review of World Energy 2024",
+      "IEA World Energy Outlook 2024",
+      "IRENA Renewable Capacity Statistics 2024",
+      "National energy agencies and statistical offices"
+    ],
+    "notes": [
+      "ev_share_new_sales_pct = battery electric + plug-in hybrid share of new passenger vehicle sales.",
+      "ev_share_fleet_pct = BEV+PHEV share of total registered passenger vehicle fleet.",
+      "renewable_electricity_pct = share of total electricity generation from renewables (hydro, wind, solar, biomass, geothermal).",
+      "oil_intensity_boe_per_1000usd_gdp = barrels of oil equivalent consumed per $1000 of GDP (market exchange rates).",
+      "oil_intensity_5yr_trend captures direction of oil intensity change from 2019-2024.",
+      "lng_substitution_potential rates the feasibility of substituting oil demand with natural gas (transport, power, industry)."
+    ]
+  },
+  "consumers": [
+    {
+      "country": "United States",
+      "ev_share_new_sales_pct": 10,
+      "ev_share_fleet_pct": 2.0,
+      "renewable_electricity_pct": 22,
+      "oil_intensity_boe_per_1000usd_gdp": 0.40,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 91,
+      "lng_substitution_potential": "moderate",
+      "notes": "EV adoption accelerating but from low base; IRA subsidies driving investment; massive existing vehicle fleet delays fleet turnover; LNG export leader"
+    },
+    {
+      "country": "China",
+      "ev_share_new_sales_pct": 45,
+      "ev_share_fleet_pct": 8.5,
+      "renewable_electricity_pct": 32,
+      "oil_intensity_boe_per_1000usd_gdp": 0.55,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 78,
+      "lng_substitution_potential": "moderate",
+      "notes": "World's largest EV market by volume; BYD, Tesla-Shanghai dominate; freight and petrochemicals keep oil demand resilient; peak oil demand expected ~2027-2030"
+    },
+    {
+      "country": "European Economic Area",
+      "ev_share_new_sales_pct": 25,
+      "ev_share_fleet_pct": 4.0,
+      "renewable_electricity_pct": 45,
+      "oil_intensity_boe_per_1000usd_gdp": 0.20,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 82,
+      "lng_substitution_potential": "moderate",
+      "notes": "EU 2035 ICE ban driving rapid EV transition; Norway at 90% EV new sales; renewables leadership with offshore wind; declining refinery capacity"
+    },
+    {
+      "country": "India",
+      "ev_share_new_sales_pct": 2,
+      "ev_share_fleet_pct": 0.3,
+      "renewable_electricity_pct": 20,
+      "oil_intensity_boe_per_1000usd_gdp": 0.45,
+      "oil_intensity_5yr_trend": "rising",
+      "refinery_capacity_utilization_pct": 95,
+      "lng_substitution_potential": "moderate",
+      "notes": "EV uptake concentrated in 2/3-wheelers; passenger EV market nascent; massive solar deployment but oil demand growing 3-4%/year on urbanization and mobility growth"
+    },
+    {
+      "country": "Russo-Kazakh",
+      "ev_share_new_sales_pct": 1,
+      "ev_share_fleet_pct": 0.1,
+      "renewable_electricity_pct": 20,
+      "oil_intensity_boe_per_1000usd_gdp": 0.70,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 85,
+      "lng_substitution_potential": "high",
+      "notes": "Negligible EV adoption; massive gas reserves favor direct gas substitution; high oil intensity reflects cold climate, industrial structure, and subsidized domestic fuel prices"
+    },
+    {
+      "country": "Japan",
+      "ev_share_new_sales_pct": 3,
+      "ev_share_fleet_pct": 0.5,
+      "renewable_electricity_pct": 22,
+      "oil_intensity_boe_per_1000usd_gdp": 0.25,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 75,
+      "lng_substitution_potential": "moderate",
+      "notes": "Surprisingly low EV uptake (Toyota hybrid dominance); oil demand declining 2-3%/year from aging population and efficiency; shuttering refineries; hydrogen strategy for transport"
+    },
+    {
+      "country": "South Korea",
+      "ev_share_new_sales_pct": 9,
+      "ev_share_fleet_pct": 2.0,
+      "renewable_electricity_pct": 8,
+      "oil_intensity_boe_per_1000usd_gdp": 0.50,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 88,
+      "lng_substitution_potential": "moderate",
+      "notes": "Hyundai/Kia EVs gaining share; very low renewable electricity (coal/nuclear dominant); high oil intensity driven by petrochemical sector; hydrogen roadmap"
+    },
+    {
+      "country": "Brazil",
+      "ev_share_new_sales_pct": 5,
+      "ev_share_fleet_pct": 0.5,
+      "renewable_electricity_pct": 85,
+      "oil_intensity_boe_per_1000usd_gdp": 0.35,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 90,
+      "lng_substitution_potential": "low",
+      "notes": "Dominant hydro-electric grid; ethanol flex-fuel fleet is the real oil substitution mechanism (not EVs); biofuels mandate reduces gasoline consumption"
+    },
+    {
+      "country": "Canada",
+      "ev_share_new_sales_pct": 12,
+      "ev_share_fleet_pct": 2.5,
+      "renewable_electricity_pct": 67,
+      "oil_intensity_boe_per_1000usd_gdp": 0.45,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 86,
+      "lng_substitution_potential": "moderate",
+      "notes": "Quebec/BC lead EV adoption with mandates; hydro-dominant grid enables clean electrification; cold climate and distances favor larger vehicles, slowing fleet transition"
+    },
+    {
+      "country": "Iran",
+      "ev_share_new_sales_pct": 0,
+      "ev_share_fleet_pct": 0.0,
+      "renewable_electricity_pct": 7,
+      "oil_intensity_boe_per_1000usd_gdp": 1.20,
+      "oil_intensity_5yr_trend": "rising",
+      "refinery_capacity_utilization_pct": 80,
+      "lng_substitution_potential": "high",
+      "notes": "No meaningful EV market; heavily subsidized domestic fuel prices encourage consumption; massive flaring and gas reinjection; sanctions block clean energy technology imports"
+    },
+    {
+      "country": "Mexico",
+      "ev_share_new_sales_pct": 2,
+      "ev_share_fleet_pct": 0.2,
+      "renewable_electricity_pct": 18,
+      "oil_intensity_boe_per_1000usd_gdp": 0.35,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 55,
+      "lng_substitution_potential": "moderate",
+      "notes": "Low EV adoption; Dos Bocas refinery investment bets on continued domestic oil processing; very low refinery utilization reflects Pemex operational issues"
+    },
+    {
+      "country": "Indonesia",
+      "ev_share_new_sales_pct": 1,
+      "ev_share_fleet_pct": 0.1,
+      "renewable_electricity_pct": 15,
+      "oil_intensity_boe_per_1000usd_gdp": 0.35,
+      "oil_intensity_5yr_trend": "rising",
+      "refinery_capacity_utilization_pct": 70,
+      "lng_substitution_potential": "moderate",
+      "notes": "Nickel-rich EV battery supply chain player but domestic EV demand nascent; coal dominant; oil demand growing with motorization; biodiesel mandate (B35) reduces import dependence"
+    },
+    {
+      "country": "Singapore",
+      "ev_share_new_sales_pct": 15,
+      "ev_share_fleet_pct": 3.0,
+      "renewable_electricity_pct": 5,
+      "oil_intensity_boe_per_1000usd_gdp": 1.00,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 85,
+      "lng_substitution_potential": "moderate",
+      "notes": "High EV share in small domestic market; oil intensity inflated by refining/trading hub activity; LNG replacing oil in power generation; 2030 ICE phase-out for new registrations"
+    },
+    {
+      "country": "United Kingdom",
+      "ev_share_new_sales_pct": 20,
+      "ev_share_fleet_pct": 3.0,
+      "renewable_electricity_pct": 42,
+      "oil_intensity_boe_per_1000usd_gdp": 0.15,
+      "oil_intensity_5yr_trend": "declining",
+      "refinery_capacity_utilization_pct": 78,
+      "lng_substitution_potential": "low",
+      "notes": "2035 ICE ban; rapid offshore wind buildout; low oil intensity reflects services-dominated economy; refinery closures (Grangemouth 2025 shutdown)"
+    },
+    {
+      "country": "Thailand",
+      "ev_share_new_sales_pct": 12,
+      "ev_share_fleet_pct": 1.0,
+      "renewable_electricity_pct": 15,
+      "oil_intensity_boe_per_1000usd_gdp": 0.60,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 85,
+      "lng_substitution_potential": "moderate",
+      "notes": "Fastest-growing EV market in Southeast Asia; Chinese EV brands (BYD, GWM, MG) rapidly gaining share; Thai Board of Investment EV incentives; auto manufacturing hub transitioning"
+    },
+    {
+      "country": "Pakistan",
+      "ev_share_new_sales_pct": 0,
+      "ev_share_fleet_pct": 0.0,
+      "renewable_electricity_pct": 12,
+      "oil_intensity_boe_per_1000usd_gdp": 0.45,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 60,
+      "lng_substitution_potential": "moderate",
+      "notes": "No meaningful EV market; CNG vehicles common (natural gas substitution for oil already occurring); grid unreliability limits electrification; LNG imports growing"
+    },
+    {
+      "country": "Philippines",
+      "ev_share_new_sales_pct": 1,
+      "ev_share_fleet_pct": 0.1,
+      "renewable_electricity_pct": 22,
+      "oil_intensity_boe_per_1000usd_gdp": 0.30,
+      "oil_intensity_5yr_trend": "rising",
+      "refinery_capacity_utilization_pct": 65,
+      "lng_substitution_potential": "moderate",
+      "notes": "EV uptake minimal; archipelago geography complicates electrification of transport; geothermal/hydro significant for power but oil demand growing with motorization"
+    },
+    {
+      "country": "MENA ex-Iran",
+      "ev_share_new_sales_pct": 2,
+      "ev_share_fleet_pct": 0.2,
+      "renewable_electricity_pct": 5,
+      "oil_intensity_boe_per_1000usd_gdp": 0.80,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 82,
+      "lng_substitution_potential": "high",
+      "notes": "UAE/Saudi pushing solar but oil consumption subsidized domestically; very high oil intensity; Vision 2030 targets diversification; LNG/gas displacement of oil in power generation underway"
+    },
+    {
+      "country": "Other",
+      "ev_share_new_sales_pct": 5,
+      "ev_share_fleet_pct": 1.0,
+      "renewable_electricity_pct": 25,
+      "oil_intensity_boe_per_1000usd_gdp": 0.30,
+      "oil_intensity_5yr_trend": "stable",
+      "refinery_capacity_utilization_pct": 80,
+      "lng_substitution_potential": "moderate",
+      "notes": "Rest-of-world aggregate; includes high-EV markets (Australia, Norway counted in EEA) and low-adoption developing economies; highly heterogeneous"
+    }
+  ]
+}

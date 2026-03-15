@@ -1,0 +1,69 @@
+---
+description: Architecture decisions, component hierarchy, state management, data flow, and build phasing
+alwaysApply: true
+---
+
+# Architecture Patterns
+
+## Component Hierarchy
+
+```
+App (router)
+  PageShell
+    Sidebar (nav links + alignment legend)
+    Header (page title + dark/light toggle)
+    Outlet (page content)
+```
+
+Pages compose chart and shared components. Pages never import other pages.
+
+## State Management
+
+React state + props only. No Redux, Zustand, or other state libraries.
+
+- `useNetworkConfig` hook: manages graph color mode, layout, scenario overlay, flow threshold, alignment filter
+- `useCountryData(entity)` hook: merges data from all sources for a single entity
+- Dark mode: stored in localStorage, toggled via class on `<html>`
+
+## Data Flow
+
+```
+JSON files (src/data/*.json)
+  -> typed barrel (src/data/index.ts)
+    -> lib transformers (graph.ts, scenario-engine.ts)
+      -> component props
+```
+
+JSON imports are immutable. All derived data is computed in `src/lib/` functions.
+
+## Routing
+
+Hash-based via `createHashRouter` (no server-side URL rewriting needed):
+
+| Path | Page |
+|------|------|
+| `/` | Overview |
+| `/network` | NetworkExplorer |
+| `/scenarios` | ScenarioSimulator |
+| `/supply-risk` | SupplyRiskAnalysis |
+| `/chokepoints` | ChokepointAnalysis |
+| `/country/:entity` | CountryProfile |
+| `/resilience` | ResilienceOutlook |
+
+## Graph Pipeline
+
+`buildGraphData()` in `src/lib/graph.ts`:
+- Accepts a config object (color mode, scenario, threshold, alignment filter)
+- Returns `{ nodes, edges }` compatible with Reagraph's `GraphInput`
+- Node size: `Math.sqrt(consumption_mbd) * 3` (consumers), `Math.sqrt(oilProduction) * 3` (producers)
+- Edge size: `Math.sqrt(supply_pct) * 0.3`
+- Edge filter: only flows >= `flowThreshold` (default 2.0%)
+
+`getDisruptedEdges()` in `src/lib/scenario-engine.ts`:
+- Chokepoint scenarios: intersects route chokepoints with affected chokepoints
+- Producer scenarios: returns all edges from affected producers
+- Disrupted edges marked red and dashed; non-disrupted edges get reduced opacity
+
+## Phase Ordering
+
+scaffold -> types/data -> shell -> Network Explorer (priority) -> Overview -> remaining pages -> polish

@@ -1,0 +1,231 @@
+{
+  "entities": {
+    "United States": {
+      "lat": 38.89,
+      "lng": -77.04,
+      "iso": "USA",
+      "iso2": "US"
+    },
+    "China": {
+      "lat": 39.90,
+      "lng": 116.40,
+      "iso": "CHN",
+      "iso2": "CN"
+    },
+    "European Economic Area": {
+      "lat": 50.85,
+      "lng": 4.35,
+      "iso": null,
+      "iso2": null,
+      "members": ["AUT","BEL","BGR","HRV","CYP","CZE","DNK","EST","FIN","FRA","DEU","GRC","HUN","ISL","IRL","ITA","LVA","LIE","LTU","LUX","MLT","NLD","NOR","POL","PRT","ROU","SVK","SVN","ESP","SWE"]
+    },
+    "India": {
+      "lat": 28.61,
+      "lng": 77.21,
+      "iso": "IND",
+      "iso2": "IN"
+    },
+    "Russo-Kazakh": {
+      "lat": 55.75,
+      "lng": 37.62,
+      "iso": null,
+      "iso2": null,
+      "members": ["RUS","KAZ"]
+    },
+    "Japan": {
+      "lat": 35.68,
+      "lng": 139.69,
+      "iso": "JPN",
+      "iso2": "JP"
+    },
+    "South Korea": {
+      "lat": 37.57,
+      "lng": 126.98,
+      "iso": "KOR",
+      "iso2": "KR"
+    },
+    "Brazil": {
+      "lat": -15.79,
+      "lng": -47.88,
+      "iso": "BRA",
+      "iso2": "BR"
+    },
+    "Canada": {
+      "lat": 45.42,
+      "lng": -75.70,
+      "iso": "CAN",
+      "iso2": "CA"
+    },
+    "Iran": {
+      "lat": 35.69,
+      "lng": 51.39,
+      "iso": "IRN",
+      "iso2": "IR"
+    },
+    "Mexico": {
+      "lat": 19.43,
+      "lng": -99.13,
+      "iso": "MEX",
+      "iso2": "MX"
+    },
+    "Indonesia": {
+      "lat": -6.21,
+      "lng": 106.85,
+      "iso": "IDN",
+      "iso2": "ID"
+    },
+    "Singapore": {
+      "lat": 1.29,
+      "lng": 103.85,
+      "iso": "SGP",
+      "iso2": "SG"
+    },
+    "United Kingdom": {
+      "lat": 51.51,
+      "lng": -0.13,
+      "iso": "GBR",
+      "iso2": "GB"
+    },
+    "Thailand": {
+      "lat": 13.76,
+      "lng": 100.50,
+      "iso": "THA",
+      "iso2": "TH"
+    },
+    "Pakistan": {
+      "lat": 33.69,
+      "lng": 73.04,
+      "iso": "PAK",
+      "iso2": "PK"
+    },
+    "Philippines": {
+      "lat": 14.60,
+      "lng": 120.98,
+      "iso": "PHL",
+      "iso2": "PH"
+    },
+    "MENA ex-Iran": {
+      "lat": 24.71,
+      "lng": 46.68,
+      "iso": null,
+      "iso2": null,
+      "members": ["SAU","IRQ","ARE","KWT","QAT","OMN","LBY","DZA","BHR"]
+    },
+    "Other": {
+      "lat": 6.52,
+      "lng": 3.38,
+      "iso": null,
+      "iso2": null,
+      "members": ["AGO","NGA","GUY","COL","VEN","TTO","ECU","GHA","TCD","COG","GAB"]
+    }
+  },
+  "chokepoints": {
+    "Strait of Hormuz": { "lat": 26.56, "lng": 56.25 },
+    "Strait of Malacca": { "lat": 2.50, "lng": 101.80 },
+    "Suez Canal + SUMED Pipeline": { "lat": 30.46, "lng": 32.35 },
+    "Bab el-Mandeb": { "lat": 12.58, "lng": 43.33 },
+    "Turkish Straits": { "lat": 41.12, "lng": 29.08 },
+    "Danish Straits": { "lat": 55.35, "lng": 11.00 },
+    "Panama Canal": { "lat": 9.08, "lng": -79.68 }
+  },
+  "pipelines": {
+    "East-West Pipeline": {
+      "waypoints": [[25.35, 49.50], [25.00, 46.50], [24.50, 42.00], [24.00, 38.20]],
+      "capacity_mbd": 5.0,
+      "operator": "Saudi Aramco",
+      "countries": ["Saudi Arabia"],
+      "status": "active"
+    },
+    "Habshan-Fujairah": {
+      "waypoints": [[23.80, 54.00], [24.20, 55.20], [25.12, 56.33]],
+      "capacity_mbd": 1.5,
+      "operator": "ADNOC",
+      "countries": ["UAE"],
+      "status": "active"
+    },
+    "BTC Pipeline": {
+      "waypoints": [[40.52, 49.87], [41.30, 47.50], [41.69, 44.80], [39.90, 41.30], [37.80, 37.50], [36.78, 36.16]],
+      "capacity_mbd": 1.2,
+      "operator": "BP",
+      "countries": ["Azerbaijan", "Georgia", "Turkey"],
+      "status": "active"
+    },
+    "CPC Pipeline": {
+      "waypoints": [[47.10, 51.92], [46.30, 48.00], [45.50, 43.50], [44.72, 37.77]],
+      "capacity_mbd": 1.5,
+      "operator": "CPC Consortium",
+      "countries": ["Kazakhstan", "Russia"],
+      "status": "active"
+    },
+    "Druzhba Pipeline": {
+      "waypoints": [[54.75, 52.42], [54.20, 45.00], [53.90, 27.57], [52.80, 23.80], [52.23, 21.01], [51.40, 17.00], [50.08, 14.44]],
+      "capacity_mbd": 1.4,
+      "operator": "Transneft",
+      "countries": ["Russia", "Belarus", "Poland", "Germany"],
+      "status": "active"
+    },
+    "ESPO Pipeline": {
+      "waypoints": [[56.50, 85.00], [55.00, 95.00], [53.50, 105.00], [51.80, 115.00], [50.50, 125.00], [48.48, 135.07]],
+      "capacity_mbd": 1.6,
+      "operator": "Transneft",
+      "countries": ["Russia", "China"],
+      "status": "active"
+    },
+    "Enbridge Mainline": {
+      "waypoints": [[53.55, -113.49], [52.50, -110.00], [50.95, -106.65], [49.90, -97.15], [49.00, -97.15], [47.50, -92.50], [46.72, -92.10]],
+      "capacity_mbd": 3.0,
+      "operator": "Enbridge",
+      "countries": ["Canada", "United States"],
+      "status": "active"
+    },
+    "Keystone Pipeline": {
+      "waypoints": [[52.37, -111.18], [50.50, -108.00], [48.50, -105.00], [44.00, -100.00], [40.33, -96.77], [38.00, -97.00], [36.00, -96.98], [29.87, -93.93]],
+      "capacity_mbd": 0.59,
+      "operator": "TC Energy",
+      "countries": ["Canada", "United States"],
+      "status": "active"
+    },
+    "Trans Mountain": {
+      "waypoints": [[53.55, -113.49], [52.90, -116.50], [51.38, -119.25], [50.67, -120.33], [49.38, -121.44], [49.25, -122.90]],
+      "capacity_mbd": 0.89,
+      "operator": "Trans Mountain Corp",
+      "countries": ["Canada"],
+      "status": "active"
+    },
+    "Kazakhstan-China Pipeline": {
+      "waypoints": [[47.10, 51.92], [48.70, 57.20], [47.80, 63.50], [47.20, 68.50], [46.80, 73.50], [45.30, 79.00], [44.50, 82.50]],
+      "capacity_mbd": 0.4,
+      "operator": "CNPC / KazMunayGas",
+      "countries": ["Kazakhstan", "China"],
+      "status": "active"
+    },
+    "Nord Stream": {
+      "waypoints": [[60.55, 28.07], [59.80, 25.50], [58.50, 21.00], [56.50, 17.00], [55.50, 14.50], [54.15, 13.66]],
+      "capacity_mbd": 0.0,
+      "operator": "Nord Stream AG",
+      "countries": ["Russia", "Germany"],
+      "status": "shut-in"
+    },
+    "Kirkuk-Ceyhan": {
+      "waypoints": [[35.47, 44.39], [36.34, 43.13], [37.50, 42.00], [38.50, 40.00], [37.80, 37.50], [36.88, 35.65]],
+      "capacity_mbd": 0.3,
+      "operator": "BOTAS",
+      "countries": ["Iraq", "Turkey"],
+      "status": "reduced"
+    },
+    "SUMED Pipeline": {
+      "waypoints": [[29.60, 32.33], [30.00, 31.50], [30.50, 30.80], [31.00, 30.00], [31.20, 29.67]],
+      "capacity_mbd": 2.5,
+      "operator": "Arab Petroleum Pipeline Co",
+      "countries": ["Egypt"],
+      "status": "active"
+    },
+    "Sino-Myanmar Pipeline": {
+      "waypoints": [[19.43, 93.55], [20.50, 95.50], [21.97, 96.08], [23.00, 98.00], [24.50, 100.50], [25.04, 102.68]],
+      "capacity_mbd": 0.44,
+      "operator": "CNPC",
+      "countries": ["Myanmar", "China"],
+      "status": "active"
+    }
+  }
+}

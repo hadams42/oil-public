@@ -1,0 +1,88 @@
+---
+description: Data handling patterns, type safety, JSON-to-TypeScript mapping, and canonical constants
+globs: dashboard/src/data/**,dashboard/src/types/**,dashboard/src/lib/**
+alwaysApply: false
+---
+
+# Data Layer Conventions
+
+## Single Source of Truth
+
+- `src/types/index.ts` defines all interfaces; field names must match JSON exactly
+- `src/data/index.ts` is the typed barrel; use `as unknown as T` for nested JSON structures
+- Never import `.json` files directly outside the barrel
+
+## Immutability
+
+JSON data is immutable at runtime. Never mutate imported arrays or objects. Create derived copies with `map`, `filter`, spread, or `structuredClone` when transformation is needed.
+
+## Canonical Constants (must match Python scripts)
+
+### Alignment Weights (`compute_risk_metrics.py`)
+
+```
+Western Alliance:  0.0
+Western-Leaning:   0.10
+Non-Aligned:       0.40
+Swing:             0.65
+Chinese Sphere:    0.75
+Russian Sphere:    0.85
+Sanctioned:       1.0
+```
+
+### Alignment Colors (`generate_trade_dot.py` / `alignments.json`)
+
+```
+Western Alliance:  #2166AC
+Western-Leaning:   #4EB3D3
+Non-Aligned:       #1B7837
+Swing:             #E08214
+Chinese Sphere:    #B2182B
+Russian Sphere:    #762A83
+Sanctioned:       #2D2D2D
+```
+
+### Node ID Mapping (`generate_trade_dot.py`)
+
+```
+United States          -> US
+China                  -> China
+European Economic Area -> EEA
+India                  -> India
+Russo-Kazakh           -> RussoKazakh
+Japan                  -> Japan
+South Korea            -> SouthKorea
+Brazil                 -> Brazil
+Canada                 -> Canada
+Iran                   -> Iran
+Mexico                 -> Mexico
+Indonesia              -> Indonesia
+Singapore              -> Singapore
+United Kingdom         -> UK
+Thailand               -> Thailand
+Pakistan               -> Pakistan
+Philippines            -> Philippines
+MENA ex-Iran           -> MENA
+Other                  -> Other
+```
+
+### HHI Tier Thresholds (`compute_risk_metrics.py`)
+
+```
+< 1500  -> Unconcentrated
+< 2500  -> Moderate
+< 5000  -> Concentrated
+>= 5000 -> Critical
+```
+
+### Flow Threshold
+
+Default: `2.0%` (matches `FLOW_THRESHOLD_PCT` and `EDGE_MIN_PCT` in Python scripts)
+
+## Graph Data Builder (`src/lib/graph.ts`)
+
+`buildGraphData()` must accept a full config object and return `{ nodes, edges }` compatible with Reagraph's `GraphInput`. Node IDs use the mapping above. Edge IDs follow `"producer_id->consumer_id"` format.
+
+## Scenario Engine (`src/lib/scenario-engine.ts`)
+
+`getDisruptedEdges()` returns a `Set<string>` of `"producer->consumer"` edge IDs that are disrupted by a given scenario. Logic mirrors `compute_scenario_impacts()` in `compute_risk_metrics.py`.

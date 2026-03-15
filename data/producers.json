@@ -1,0 +1,65 @@
+[
+  {
+    "rank": 1,
+    "country": "MENA ex-Iran",
+    "oilProduction": 30.41,
+    "shareOfWorld": 29.42,
+    "cumulativeShare": 29.42
+  },
+  {
+    "rank": 2,
+    "country": "United States",
+    "oilProduction": 22.84,
+    "shareOfWorld": 22.10,
+    "cumulativeShare": 51.52
+  },
+  {
+    "rank": 3,
+    "country": "Russo-Kazakh",
+    "oilProduction": 12.38,
+    "shareOfWorld": 11.98,
+    "cumulativeShare": 63.50
+  },
+  {
+    "rank": 4,
+    "country": "Canada",
+    "oilProduction": 6.00,
+    "shareOfWorld": 5.81,
+    "cumulativeShare": 69.31
+  },
+  {
+    "rank": 5,
+    "country": "China",
+    "oilProduction": 5.33,
+    "shareOfWorld": 5.16,
+    "cumulativeShare": 74.47
+  },
+  {
+    "rank": 6,
+    "country": "Brazil",
+    "oilProduction": 4.28,
+    "shareOfWorld": 4.14,
+    "cumulativeShare": 78.61
+  },
+  {
+    "rank": 7,
+    "country": "Iran",
+    "oilProduction": 3.26,
+    "shareOfWorld": 3.15,
+    "cumulativeShare": 81.76
+  },
+  {
+    "rank": 8,
+    "country": "European Economic Area",
+    "oilProduction": 2.32,
+    "shareOfWorld": 2.24,
+    "cumulativeShare": 84.00
+  },
+  {
+    "rank": 9,
+    "country": "Mexico",
+    "oilProduction": 2.01,
+    "shareOfWorld": 1.95,
+    "cumulativeShare": 85.95
+  }
+]

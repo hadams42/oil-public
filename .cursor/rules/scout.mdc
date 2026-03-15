@@ -1,0 +1,52 @@
+---
+description: Codebase exploration guidance -- where to find business logic, data schemas, and constants
+alwaysApply: true
+---
+
+# Codebase Scouting Guide
+
+## Python Scripts (Canonical Business Logic)
+
+### `compute_risk_metrics.py`
+
+- HHI formula: `sum(pct^2)` for each consumer's supply_pct values
+- Alignment risk: weighted sum of supply shares by alignment category
+- Bilateral asymmetry: leverage_ratio = consumer_dependency_pct / producer_export_share_pct
+- Scenario impacts: iterates routes, checks chokepoint/producer intersection, applies reduction
+- Constants: `ALIGNMENT_WEIGHTS`, `HHI_TIERS`, `FLOW_THRESHOLD_PCT`, `OTHER_PRODUCER_ALIGNMENT`
+
+### `generate_trade_dot.py`
+
+- `NODE_ID` dict: canonical entity-to-short-ID mapping (19 entries)
+- `DISPLAY_LABEL` dict: display names with line breaks for graph labels
+- `EDGE_MIN_PCT = 2.0`: minimum flow to draw an edge
+- `EDGE_LABEL_MIN_PCT = 10.0`: minimum flow to label an edge
+- Node sizing: `node_width(self_pct) = 2.5 - (self_pct / 100) * 1.0`
+- Edge sizing: `edge_penwidth(supply_pct) = 0.4 + (supply_pct / 100) * 5.6`
+- Color palette: built from `alignments.json` entities, fallback `#999999`
+
+## Data Files (`data/`)
+
+When exploring data schemas, check files in this order:
+1. `alignments.json` -- entity list and alignment categories (defines the universe)
+2. `trade_matrix.json` -- the core supply-share matrix linking producers to consumers
+3. `risk_metrics.json` -- all computed derivatives (HHI, alignment risk, scenarios, global)
+4. Remaining files for supplementary dimensions
+
+## Constants to Keep in Sync
+
+These values appear in both Python and TypeScript -- any change must be mirrored:
+
+| Constant | Python location | TypeScript location |
+|----------|----------------|---------------------|
+| `ALIGNMENT_WEIGHTS` | `compute_risk_metrics.py:20-28` | `src/lib/colors.ts` |
+| `ALIGNMENT_COLORS` | `alignments.json` + `generate_trade_dot.py` | `src/lib/colors.ts` |
+| `NODE_ID` | `generate_trade_dot.py:45-65` | `src/lib/graph.ts` |
+| `HHI_TIERS` | `compute_risk_metrics.py:34-39` | `src/lib/format.ts` or `src/lib/colors.ts` |
+| `FLOW_THRESHOLD_PCT` | `compute_risk_metrics.py:32` | `src/lib/graph.ts` default config |
+
+## Entity Name Consistency
+
+Entity names must match exactly across `alignments.json`, `trade_matrix.json`, `consumers.json`, `producers.json`, and `risk_metrics.json`. The canonical list is the 17 consumer names from `trade_matrix.json.matrix[].consumer` plus the 10 producer names from `trade_matrix.json.producers`.
+
+Key entities to watch for spelling: `"European Economic Area"`, `"Russo-Kazakh"`, `"MENA ex-Iran"`, `"South Korea"`.

@@ -1,0 +1,62 @@
+---
+description: Post-implementation review checklist applied after each build phase
+alwaysApply: true
+---
+
+# Review Checklist
+
+Apply this checklist after completing each implementation phase.
+
+## Type Safety
+
+- No implicit `any` (except the necessary casts in `src/data/index.ts`)
+- All component props have explicit interfaces
+- All data access paths are type-checked; no unchecked indexing into records
+
+## Data Correctness
+
+- Entity names match exactly across JSON files (spelling, casing, spacing)
+- Joins between datasets use the canonical entity name, not display labels
+- Node ID mapping matches `generate_trade_dot.py`'s `NODE_ID` dict
+- HHI tiers and alignment weights match `compute_risk_metrics.py`
+
+## Responsive Design
+
+- Desktop (>= 1024px): full sidebar, multi-column layouts
+- Tablet (768-1023px): collapsed sidebar icons, charts stack
+- Mobile (< 768px): Sheet drawer navigation, single column
+
+## Accessibility
+
+- Focus rings on all interactive elements
+- `aria-label` on charts and graph canvas
+- Keyboard navigation for selects, toggles, tabs, and table rows
+
+## Performance
+
+- Chart components wrapped in `React.memo` when data props are stable
+- Pages lazy-loaded with `React.lazy` + `Suspense`
+- No unnecessary re-renders from unstable object/array references in props
+
+## Build Health
+
+- `pnpm build` succeeds with zero TypeScript errors
+- No unused imports or variables
+- No console.log statements left in production code
+
+## Cross-Page Navigation
+
+- Every entity name rendered in the UI is a clickable `EntityLink`
+- `/#/country/:entity` routes resolve for all 17 consumers and 10 producers
+
+## Theme Correctness
+
+- Both dark and light themes render without broken colors
+- No hardcoded hex values that only work in one theme
+- shadcn components inherit theme correctly
+
+## Edge Cases
+
+- `days_of_net_import_cover: null` handled for net exporters
+- Empty scenario impact (0% disrupted) renders gracefully
+- Missing data for entities not in all datasets shows fallback UI

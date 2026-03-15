@@ -1,0 +1,318 @@
+{
+  "metadata": {
+    "description": "Producer-consumer oil supply matrix showing percentage of each consumer's total demand supplied by each producer region (2024 data)",
+    "unit": "percentage of consumer total oil demand",
+    "year": 2024,
+    "sources": [
+      "EIA (U.S. Energy Information Administration) - US crude oil imports by country; SHIP Act Iran export reports",
+      "Eurostat / Voronoi - EU crude oil import breakdown by supplying country",
+      "Reuters / China General Administration of Customs - China crude oil imports by source",
+      "India PPAC / Informist Media - India crude oil imports by source",
+      "METI (Japan Ministry of Economy, Trade and Industry) - Japan crude oil imports",
+      "KNOC / S&P Global / MEES - South Korea crude oil imports",
+      "OEC (Observatory of Economic Complexity) / World Bank WITS - Indonesia trade data",
+      "Trading Economics / CEIC - Singapore trade data",
+      "Thailand EPPO / DeepBeez - Thailand crude oil imports",
+      "UK DESNZ / Statista - UK crude oil imports",
+      "Energy Institute Statistical Review 2025 (covering 2024 data)",
+      "OEC / Worldometer / DeepBeez - Pakistan and Philippines crude oil import and consumption data"
+    ],
+    "notes": [
+      "Values represent percentage of each consumer's total oil demand supplied by each producer.",
+      "Rows sum to 100%.",
+      "Iran exports routed via Malaysia transshipment are attributed to Iran (primarily destined for China).",
+      "EEA as producer aggregates Norway (~2.02 mbd), Denmark, Italy, Romania, and other EEA member state oil production (~0.30 mbd combined).",
+      "Russo-Kazakh aggregates Russia (~10.53 mbd) and Kazakhstan (~1.85 mbd) oil production.",
+      "'Other' captures all producers not in the 9 named columns (e.g., Angola, Nigeria, Guyana, Colombia, Venezuela, etc.).",
+      "For net-exporting consumers (US, Russo-Kazakh, Brazil, Canada, Iran, Mexico, MENA ex-Iran), domestic production serving domestic demand is mapped to that country's producer column where applicable.",
+      "MENA ex-Iran aggregates Saudi Arabia, Iraq, UAE, Kuwait, Qatar, Oman, Libya, Algeria, and other MENA producers excluding Iran.",
+      "Some consumer-level bilateral data is approximate where granular source data is paywalled; best-available public 2024 data was used."
+    ]
+  },
+  "producers": [
+    "MENA ex-Iran",
+    "Iran",
+    "United States",
+    "Russo-Kazakh",
+    "Canada",
+    "China",
+    "Brazil",
+    "European Economic Area",
+    "Mexico",
+    "Other"
+  ],
+  "matrix": [
+    {
+      "consumer": "United States",
+      "consumption_mbd": 19.0,
+      "supply_pct": {
+        "MENA ex-Iran": 2.9,
+        "Iran": 0.0,
+        "United States": 65.8,
+        "Russo-Kazakh": 0.0,
+        "Canada": 24.5,
+        "China": 0.0,
+        "Brazil": 1.1,
+        "European Economic Area": 0.0,
+        "Mexico": 3.3,
+        "Other": 2.4
+      }
+    },
+    {
+      "consumer": "China",
+      "consumption_mbd": 16.37,
+      "supply_pct": {
+        "MENA ex-Iran": 29.5,
+        "Iran": 8.9,
+        "United States": 0.3,
+        "Russo-Kazakh": 13.9,
+        "Canada": 0.2,
+        "China": 32.6,
+        "Brazil": 3.1,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 11.5
+      }
+    },
+    {
+      "consumer": "European Economic Area",
+      "consumption_mbd": 10.9,
+      "supply_pct": {
+        "MENA ex-Iran": 15.3,
+        "Iran": 0.0,
+        "United States": 11.2,
+        "Russo-Kazakh": 7.7,
+        "Canada": 1.1,
+        "China": 0.0,
+        "Brazil": 3.6,
+        "European Economic Area": 27.2,
+        "Mexico": 0.4,
+        "Other": 33.5
+      }
+    },
+    {
+      "consumer": "India",
+      "consumption_mbd": 5.62,
+      "supply_pct": {
+        "MENA ex-Iran": 38.5,
+        "Iran": 0.0,
+        "United States": 2.8,
+        "Russo-Kazakh": 30.5,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.6,
+        "European Economic Area": 0.0,
+        "Mexico": 0.5,
+        "Other": 27.1
+      }
+    },
+    {
+      "consumer": "Russo-Kazakh",
+      "consumption_mbd": 4.20,
+      "supply_pct": {
+        "MENA ex-Iran": 0.0,
+        "Iran": 0.0,
+        "United States": 0.0,
+        "Russo-Kazakh": 100.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 0.0
+      }
+    },
+    {
+      "consumer": "Japan",
+      "consumption_mbd": 3.24,
+      "supply_pct": {
+        "MENA ex-Iran": 87.7,
+        "Iran": 0.0,
+        "United States": 3.4,
+        "Russo-Kazakh": 0.8,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 8.1
+      }
+    },
+    {
+      "consumer": "South Korea",
+      "consumption_mbd": 2.89,
+      "supply_pct": {
+        "MENA ex-Iran": 55.5,
+        "Iran": 0.0,
+        "United States": 14.4,
+        "Russo-Kazakh": 5.7,
+        "Canada": 1.5,
+        "China": 0.0,
+        "Brazil": 1.2,
+        "European Economic Area": 0.0,
+        "Mexico": 1.0,
+        "Other": 20.7
+      }
+    },
+    {
+      "consumer": "Brazil",
+      "consumption_mbd": 2.58,
+      "supply_pct": {
+        "MENA ex-Iran": 0.0,
+        "Iran": 0.0,
+        "United States": 0.0,
+        "Russo-Kazakh": 0.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 100.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 0.0
+      }
+    },
+    {
+      "consumer": "Canada",
+      "consumption_mbd": 2.33,
+      "supply_pct": {
+        "MENA ex-Iran": 3.4,
+        "Iran": 0.0,
+        "United States": 8.6,
+        "Russo-Kazakh": 0.0,
+        "Canada": 85.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 3.0
+      }
+    },
+    {
+      "consumer": "Iran",
+      "consumption_mbd": 1.95,
+      "supply_pct": {
+        "MENA ex-Iran": 0.0,
+        "Iran": 100.0,
+        "United States": 0.0,
+        "Russo-Kazakh": 0.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 0.0
+      }
+    },
+    {
+      "consumer": "Mexico",
+      "consumption_mbd": 1.85,
+      "supply_pct": {
+        "MENA ex-Iran": 0.0,
+        "Iran": 0.0,
+        "United States": 47.0,
+        "Russo-Kazakh": 0.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 52.4,
+        "Other": 0.6
+      }
+    },
+    {
+      "consumer": "Indonesia",
+      "consumption_mbd": 1.63,
+      "supply_pct": {
+        "MENA ex-Iran": 16.0,
+        "Iran": 0.0,
+        "United States": 2.5,
+        "Russo-Kazakh": 0.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 81.5
+      }
+    },
+    {
+      "consumer": "Singapore",
+      "consumption_mbd": 1.49,
+      "supply_pct": {
+        "MENA ex-Iran": 55.0,
+        "Iran": 0.0,
+        "United States": 5.0,
+        "Russo-Kazakh": 4.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 2.5,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 33.5
+      }
+    },
+    {
+      "consumer": "United Kingdom",
+      "consumption_mbd": 1.33,
+      "supply_pct": {
+        "MENA ex-Iran": 2.0,
+        "Iran": 0.0,
+        "United States": 17.2,
+        "Russo-Kazakh": 2.5,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 14.3,
+        "Mexico": 0.0,
+        "Other": 64.0
+      }
+    },
+    {
+      "consumer": "Thailand",
+      "consumption_mbd": 1.25,
+      "supply_pct": {
+        "MENA ex-Iran": 46.3,
+        "Iran": 0.0,
+        "United States": 9.5,
+        "Russo-Kazakh": 1.8,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 42.4
+      }
+    },
+    {
+      "consumer": "Pakistan",
+      "consumption_mbd": 0.48,
+      "supply_pct": {
+        "MENA ex-Iran": 83.0,
+        "Iran": 0.0,
+        "United States": 0.0,
+        "Russo-Kazakh": 0.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 17.0
+      }
+    },
+    {
+      "consumer": "Philippines",
+      "consumption_mbd": 0.47,
+      "supply_pct": {
+        "MENA ex-Iran": 50.0,
+        "Iran": 0.0,
+        "United States": 0.0,
+        "Russo-Kazakh": 2.0,
+        "Canada": 0.0,
+        "China": 0.0,
+        "Brazil": 0.0,
+        "European Economic Area": 0.0,
+        "Mexico": 0.0,
+        "Other": 48.0
+      }
+    }
+  ]
+}

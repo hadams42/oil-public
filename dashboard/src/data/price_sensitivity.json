@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "description": "Economic exposure to oil price movements per consumer (2024 data)",
+    "year": 2024,
+    "oil_price_assumption_usd_bbl": 80,
+    "sources": [
+      "IMF World Economic Outlook October 2024",
+      "World Bank Global Economic Prospects",
+      "IEA estimates of oil price GDP pass-through",
+      "OECD Economic Outlook",
+      "National statistical offices (BEA, NBS, Eurostat, etc.)"
+    ],
+    "notes": [
+      "GDP at market exchange rates (not PPP).",
+      "Oil import bill estimated as: net_imports_mbd * 365 * price_per_barrel / 1000 (in billion USD).",
+      "gdp_impact_per_10usd_bbl_pct is the estimated percentage point change in GDP growth for a sustained $10/bbl oil price increase. Negative for net importers, positive for net exporters.",
+      "Net exporters show export revenue instead of import bill (positive values represent revenue, not cost).",
+      "Estimates are stylized elasticities from IMF/IEA literature, not precise econometric forecasts."
+    ]
+  },
+  "consumers": [
+    {
+      "country": "United States",
+      "gdp_trillion_usd": 28.8,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.05,
+      "net_importer": false,
+      "notes": "Net exporter of petroleum products; crude imports offset by refined product exports; marginal GDP benefit from higher prices due to shale sector investment"
+    },
+    {
+      "country": "China",
+      "gdp_trillion_usd": 18.5,
+      "oil_import_bill_billion_usd": 322,
+      "oil_import_bill_pct_gdp": 1.7,
+      "gdp_impact_per_10usd_bbl_pct": -0.15,
+      "net_importer": true,
+      "notes": "World's largest crude importer; partially offset by domestic refining margins on product exports; petrochemical integration reduces net exposure"
+    },
+    {
+      "country": "European Economic Area",
+      "gdp_trillion_usd": 18.0,
+      "oil_import_bill_billion_usd": 232,
+      "oil_import_bill_pct_gdp": 1.3,
+      "gdp_impact_per_10usd_bbl_pct": -0.10,
+      "net_importer": true,
+      "notes": "Norway is a net exporter within EEA but aggregate is heavily import-dependent; high fuel taxes buffer consumer price pass-through"
+    },
+    {
+      "country": "India",
+      "gdp_trillion_usd": 3.9,
+      "oil_import_bill_billion_usd": 136,
+      "oil_import_bill_pct_gdp": 3.5,
+      "gdp_impact_per_10usd_bbl_pct": -0.30,
+      "net_importer": true,
+      "notes": "Oil import bill is largest single current account drag; government fuel subsidies amplify fiscal impact; highly sensitive to price swings"
+    },
+    {
+      "country": "Russo-Kazakh",
+      "gdp_trillion_usd": 2.3,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.80,
+      "net_importer": false,
+      "notes": "Oil and gas export revenue ~30-40% of Russian federal budget; highly positive price sensitivity; price cap reduces realized gains"
+    },
+    {
+      "country": "Japan",
+      "gdp_trillion_usd": 4.2,
+      "oil_import_bill_billion_usd": 92,
+      "oil_import_bill_pct_gdp": 2.2,
+      "gdp_impact_per_10usd_bbl_pct": -0.30,
+      "net_importer": true,
+      "notes": "Near-total import dependence; weak yen amplifies USD-denominated oil costs; declining consumption partially offsets exposure"
+    },
+    {
+      "country": "South Korea",
+      "gdp_trillion_usd": 1.7,
+      "oil_import_bill_billion_usd": 81,
+      "oil_import_bill_pct_gdp": 4.8,
+      "gdp_impact_per_10usd_bbl_pct": -0.40,
+      "net_importer": true,
+      "notes": "Extremely high oil import bill relative to GDP; major refining hub (re-exports partially offset); petrochemical sector amplifies exposure"
+    },
+    {
+      "country": "Brazil",
+      "gdp_trillion_usd": 2.2,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.15,
+      "net_importer": false,
+      "notes": "Net exporter since pre-salt ramp-up; Petrobras royalties and dividends benefit federal budget; ethanol flex-fuel fleet reduces domestic price sensitivity"
+    },
+    {
+      "country": "Canada",
+      "gdp_trillion_usd": 2.1,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.30,
+      "net_importer": false,
+      "notes": "Major net exporter; Alberta economy highly correlated with oil prices; WCS discount to WTI reduces upside capture"
+    },
+    {
+      "country": "Iran",
+      "gdp_trillion_usd": 0.4,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.60,
+      "net_importer": false,
+      "notes": "Oil exports ~50% of government revenue; sanctions limit realized prices (typically $10-15 discount to Brent); parallel market exchange rate distorts GDP measurement"
+    },
+    {
+      "country": "Mexico",
+      "gdp_trillion_usd": 1.8,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 0.10,
+      "net_importer": false,
+      "notes": "Marginal net exporter of crude but net importer of refined products; Pemex hedging program historically stabilizes fiscal revenue; declining production eroding exporter status"
+    },
+    {
+      "country": "Indonesia",
+      "gdp_trillion_usd": 1.4,
+      "oil_import_bill_billion_usd": 23,
+      "oil_import_bill_pct_gdp": 1.6,
+      "gdp_impact_per_10usd_bbl_pct": -0.15,
+      "net_importer": true,
+      "notes": "Net importer since 2004; fuel subsidies are politically sensitive and fiscally costly; domestic gas/coal partially substitutes for oil"
+    },
+    {
+      "country": "Singapore",
+      "gdp_trillion_usd": 0.5,
+      "oil_import_bill_billion_usd": 43,
+      "oil_import_bill_pct_gdp": 8.6,
+      "gdp_impact_per_10usd_bbl_pct": -0.10,
+      "net_importer": true,
+      "notes": "Very high gross import bill reflects refining/trading hub role (re-exports offset ~70% of gross imports); net exposure much smaller than gross figures suggest"
+    },
+    {
+      "country": "United Kingdom",
+      "gdp_trillion_usd": 3.5,
+      "oil_import_bill_billion_usd": 17,
+      "oil_import_bill_pct_gdp": 0.5,
+      "gdp_impact_per_10usd_bbl_pct": -0.05,
+      "net_importer": true,
+      "notes": "North Sea production covers ~55% of demand; windfall tax on producers partially offsets consumer impact; relatively low net exposure"
+    },
+    {
+      "country": "Thailand",
+      "gdp_trillion_usd": 0.5,
+      "oil_import_bill_billion_usd": 24,
+      "oil_import_bill_pct_gdp": 4.8,
+      "gdp_impact_per_10usd_bbl_pct": -0.35,
+      "net_importer": true,
+      "notes": "High import dependence (~67% of consumption); fuel subsidies (Oil Fuel Fund) buffer retail prices but strain fiscal position"
+    },
+    {
+      "country": "Pakistan",
+      "gdp_trillion_usd": 0.35,
+      "oil_import_bill_billion_usd": 12,
+      "oil_import_bill_pct_gdp": 3.4,
+      "gdp_impact_per_10usd_bbl_pct": -0.45,
+      "net_importer": true,
+      "notes": "Chronic balance of payments stress; IMF program conditionality constrains subsidy response; oil imports compete with forex needed for debt service"
+    },
+    {
+      "country": "Philippines",
+      "gdp_trillion_usd": 0.44,
+      "oil_import_bill_billion_usd": 13,
+      "oil_import_bill_pct_gdp": 3.0,
+      "gdp_impact_per_10usd_bbl_pct": -0.25,
+      "net_importer": true,
+      "notes": "Near-total import dependence (~97%); remittance-dependent economy where oil costs directly affect household consumption"
+    },
+    {
+      "country": "MENA ex-Iran",
+      "gdp_trillion_usd": 3.5,
+      "oil_import_bill_billion_usd": 0,
+      "oil_import_bill_pct_gdp": 0.0,
+      "gdp_impact_per_10usd_bbl_pct": 1.00,
+      "net_importer": false,
+      "notes": "Most price-sensitive producer bloc; Saudi fiscal breakeven ~$80-85/bbl; aggregate GDP dominated by oil revenue; highest positive sensitivity in dataset"
+    },
+    {
+      "country": "Other",
+      "gdp_trillion_usd": 25.0,
+      "oil_import_bill_billion_usd": 267,
+      "oil_import_bill_pct_gdp": 1.1,
+      "gdp_impact_per_10usd_bbl_pct": -0.10,
+      "net_importer": true,
+      "notes": "Aggregate rest-of-world; mix of net importers (Turkey, Australia, much of Africa) and minor exporters (Angola, Nigeria); net importer in aggregate"
+    }
+  ]
+}
